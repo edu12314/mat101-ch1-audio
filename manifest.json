@@ -1,0 +1,2143 @@
+{
+ "title": "MAT 101 · Chapter 1 — Algebraic fundamentals",
+ "language": "ar-EG (mathematical terms in English)",
+ "voice": "Leda",
+ "created": "2026-12-24",
+ "steps": [
+  {
+   "index": 1,
+   "scene": "s01",
+   "scene_title": "§1.1 · Real numbers",
+   "section": "§1.1 · Real numbers",
+   "step_in_scene": 1,
+   "chip": "Chapter 1 · opening",
+   "line": "أهلاً بيك في Chapter One. الفصل ده اسمه algebraic fundamentals، وهو أساس كل اللي جاي، فخلينا نمشي عليه بالتفصيل، حتة حتة، من غير ما نتخطى خطوة.",
+   "audio": "audio/step-001.wav",
+   "scene_audio": "audio/s01.mp3",
+   "duration_sec": 12.6,
+   "screen_katex": "\\text{Chapter 1 · Algebraic fundamentals}",
+   "animation": "Chapter card fades up on the empty board, sits centred; the paper background stays clean.",
+   "visible_blocks": [
+    "card"
+   ],
+   "wav": "/downloads/speech-20261224-232824.wav",
+   "start_sec": 0.0
+  },
+  {
+   "index": 2,
+   "scene": "s01",
+   "scene_title": "§1.1 · Real numbers",
+   "section": "§1.1 · Real numbers",
+   "step_in_scene": 2,
+   "chip": "N · natural numbers",
+   "line": "أول مجموعة في الرياضة: الـ natural numbers، ورمزها N. دي أرقام العدّ: one, two, three، وماشي على طول. مش فيها صفر، ومش فيها سالب.",
+   "audio": "audio/step-002.wav",
+   "scene_audio": "audio/s01.mp3",
+   "duration_sec": 12.8,
+   "screen_katex": "\\mathbb{N}=\\{1,2,3,\\dots\\}",
+   "animation": "Card slides up and out. N appears in the same slot with a scale-pop (100% → 104% → 100%) as the word \"N\" is said.",
+   "visible_blocks": [
+    "bN"
+   ],
+   "wav": "/downloads/speech-20261224-232832.wav",
+   "start_sec": 12.6
+  },
+  {
+   "index": 3,
+   "scene": "s01",
+   "scene_title": "§1.1 · Real numbers",
+   "section": "§1.1 · Real numbers",
+   "step_in_scene": 3,
+   "chip": "Z · integers",
+   "line": "لو ضفنا الصفر والسوالب، بقى عندنا الـ integers، Z. يعني minus three، minus two، minus one، zero، one، two، وفي الاتجاهين على طول.",
+   "audio": "audio/step-003.wav",
+   "scene_audio": "audio/s01.mp3",
+   "duration_sec": 12.36,
+   "screen_katex": "\\mathbb{Z}=\\{\\dots,-3,-2,-1,0,1,2,3,\\dots\\}",
+   "animation": "Z slides in below N and pushes N up slightly; the ellipsis at both ends of Z draws outward left and right.",
+   "visible_blocks": [
+    "bN",
+    "bZ"
+   ],
+   "wav": "/downloads/speech-20261224-232840.wav",
+   "start_sec": 25.4
+  },
+  {
+   "index": 4,
+   "scene": "s01",
+   "scene_title": "§1.1 · Real numbers",
+   "section": "§1.1 · Real numbers",
+   "step_in_scene": 4,
+   "chip": "Q · rational numbers",
+   "line": "بعدهم الـ rational numbers، Q. أي رقم ينفع تكتبه p over q، بشرط إن p و q أعداد صحيحة، و q مش بيساوي zero. نص، تلات ترباع، minus سبعة على تلاتة، كلهم rational.",
+   "audio": "audio/step-004.wav",
+   "scene_audio": "audio/s01.mp3",
+   "duration_sec": 18.76,
+   "screen_katex": "\\mathbb{Q}=\\left\\{\\dfrac{p}{q}\\;:\\;p,q\\in\\mathbb{Z},\\;q\\neq 0\\right\\}",
+   "animation": "Q slides in below Z; the fraction p/q assembles part by part (p, then the bar drawing left-to-right, then q), then the condition q≠0 pops in.",
+   "visible_blocks": [
+    "bN",
+    "bZ",
+    "bQ"
+   ],
+   "wav": "/downloads/speech-20261224-232850.wav",
+   "start_sec": 37.76
+  },
+  {
+   "index": 5,
+   "scene": "s01",
+   "scene_title": "§1.1 · Real numbers",
+   "section": "§1.1 · Real numbers",
+   "step_in_scene": 5,
+   "chip": "irrational numbers",
+   "line": "لكن فيه أرقام مستحيل تتكتب ككسر، زي root two، و pi. دول الـ irrational numbers. وده مش تقريب، ده إثبات: root two مش كسر أبداً.",
+   "audio": "audio/step-005.wav",
+   "scene_audio": "audio/s01.mp3",
+   "duration_sec": 12.36,
+   "screen_katex": "\\sqrt{2}\\quad \\pi",
+   "animation": "The row widens: √2 fades in on the left, π on the right, and the caption \"irrational · not a fraction\" fades under them.",
+   "visible_blocks": [
+    "bN",
+    "bZ",
+    "bQ",
+    "bI"
+   ],
+   "wav": "/downloads/speech-20261224-232858.wav",
+   "start_sec": 56.52
+  },
+  {
+   "index": 6,
+   "scene": "s01",
+   "scene_title": "§1.1 · Real numbers",
+   "section": "§1.1 · Real numbers",
+   "step_in_scene": 6,
+   "chip": "R · the real numbers",
+   "line": "نجمع الاتنين مع بعض، الـ rational والـ irrational، يبقى عندنا الـ real numbers، R. وكل رقم بتقابله في المسائل هو real number. وبالترتيب: N جوه Z، و Z جوه Q، و Q جوه R.",
+   "audio": "audio/step-006.wav",
+   "scene_audio": "audio/s01.mp3",
+   "duration_sec": 17.96,
+   "screen_katex": "\\mathbb{R}=\\mathbb{Q}\\;\\cup\\;(\\text{irrationals})\\quad \\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}",
+   "animation": "R slides in below Q; then the chain N⊂Z⊂Q⊂R draws its four subset signs one after another, left to right, each with a quick pulse as it lands.",
+   "visible_blocks": [
+    "bN",
+    "bZ",
+    "bQ",
+    "bI",
+    "bR",
+    "bNest"
+   ],
+   "wav": "/downloads/speech-20261224-232908.wav",
+   "start_sec": 68.88
+  },
+  {
+   "index": 7,
+   "scene": "s01",
+   "scene_title": "§1.1 · Real numbers",
+   "section": "§1.1 · Real numbers",
+   "step_in_scene": 7,
+   "chip": "C · complex numbers",
+   "line": "آخر حاجة في الـ section: المعادلة x squared plus one يساوي zero ملهاش حل في R، لأن أي مربع موجب. فعرّفوا رقم جديد، i، بحيث i squared يساوي minus one، وطلعنا منه الـ complex numbers، C. إحنا شغلنا في R، بس اعرف إن C موجودة.",
+   "audio": "audio/step-007.wav",
+   "scene_audio": "audio/s01.mp3",
+   "duration_sec": 20.6,
+   "screen_katex": "i^{2}=-1,\\qquad \\mathbb{C}=\\{a+bi\\}",
+   "animation": "Everything above dims to 35% opacity; i²=−1 enters alone and pulses once, then C={a+bi} slides under it.",
+   "visible_blocks": [
+    "bN",
+    "bZ",
+    "bQ",
+    "bI",
+    "bR",
+    "bNest",
+    "bC"
+   ],
+   "wav": "/downloads/speech-20261224-232918.wav",
+   "start_sec": 86.84
+  },
+  {
+   "index": 8,
+   "scene": "s02",
+   "scene_title": "§1.2–1.3 · The real line and intervals",
+   "section": "§1.2–1.3 · The real line and intervals",
+   "step_in_scene": 1,
+   "chip": "§1.2 · the real line",
+   "line": "تاني فكرة، ومن أجمل أفكار الرياضة: كل real number ليه نقطة واحدة على الخط، وكل نقطة على الخط ليها real number واحد. واحدة بواحدة، مفيش تكرار ومفيش فراغ.",
+   "audio": "audio/step-008.wav",
+   "scene_audio": "audio/s02.mp3",
+   "duration_sec": 14.4,
+   "screen_katex": "\\mathbb{R}\\;\\text{— the real line}",
+   "animation": "A single horizontal axis draws from left to right across the stage, arrowhead last, tick marks ticking in one by one.",
+   "visible_blocks": [
+    "nl",
+    "note"
+   ],
+   "wav": "/downloads/speech-20261224-232927.wav",
+   "start_sec": 0.0
+  },
+  {
+   "index": 9,
+   "scene": "s02",
+   "scene_title": "§1.2–1.3 · The real line and intervals",
+   "section": "§1.2–1.3 · The real line and intervals",
+   "step_in_scene": 2,
+   "chip": "§1.2 · points are numbers",
+   "line": "يعني الخط ده مرايا لـ R. الرقم two مكانه هنا، و minus three مكانه هنا. والمسافة بين أي نقطتين على الخط دي مسافة بين رقمين حقيقيين.",
+   "audio": "audio/step-009.wav",
+   "scene_audio": "audio/s02.mp3",
+   "duration_sec": 12.52,
+   "screen_katex": "x\\in\\mathbb{R}\\;\\longleftrightarrow\\;\\text{one point}",
+   "animation": "Two dots drop onto the axis at 2 and −3 with a small bounce; the sentence \"one real number ↔ one point\" appears under the axis.",
+   "visible_blocks": [
+    "nl",
+    "note"
+   ],
+   "wav": "/downloads/speech-20261224-232934.wav",
+   "start_sec": 14.4
+  },
+  {
+   "index": 10,
+   "scene": "s02",
+   "scene_title": "§1.2–1.3 · The real line and intervals",
+   "section": "§1.2–1.3 · The real line and intervals",
+   "step_in_scene": 3,
+   "chip": "§1.3 · order",
+   "line": "والخط كمان بيرتب الأرقام. a أصغر من b معناها إن فيه مسافة موجبة بينهم: b يساوي a plus d، و d أكبر من zero.",
+   "audio": "audio/step-010.wav",
+   "scene_audio": "audio/s02.mp3",
+   "duration_sec": 12.12,
+   "screen_katex": "a<b\\iff b=a+d,\\quad d>0",
+   "animation": "The axis stays; the caption under it swaps to a<b ⟺ b=a+d, d>0, entering with a fade-up.",
+   "visible_blocks": [
+    "nl",
+    "note"
+   ],
+   "wav": "/downloads/speech-20261224-232942.wav",
+   "start_sec": 26.92
+  },
+  {
+   "index": 11,
+   "scene": "s02",
+   "scene_title": "§1.2–1.3 · The real line and intervals",
+   "section": "§1.2–1.3 · The real line and intervals",
+   "step_in_scene": 4,
+   "chip": "§1.3 · notation",
+   "line": "ونفس الفكرة بأربع طرق كتابة: a أصغر من b، أو b أكبر من a، أو a أصغر من أو يساوي b، أو b أكبر من أو يساوي a. الأربعة كلهم نفس المعنى بالظبط.",
+   "audio": "audio/step-011.wav",
+   "scene_audio": "audio/s02.mp3",
+   "duration_sec": 14.32,
+   "screen_katex": "a<b\\qquad b>a\\qquad a\\le b\\qquad b\\ge a",
+   "animation": "The caption morphs in place into the four notations, laid out in one row with equal spacing; each of the four pulses in turn as it is named.",
+   "visible_blocks": [
+    "nl",
+    "note"
+   ],
+   "wav": "/downloads/speech-20261224-232951.wav",
+   "start_sec": 39.04
+  },
+  {
+   "index": 12,
+   "scene": "s02",
+   "scene_title": "§1.2–1.3 · The real line and intervals",
+   "section": "§1.2–1.3 · The real line and intervals",
+   "step_in_scene": 5,
+   "chip": "]a,b[ · open interval",
+   "line": "دلوقتي الـ intervals. القوس المفتوح معناه الطرف مش داخل. a و b بين قوسين مفتوحين يعني x أكبر من a وأصغر من b، من غير ما يشمل a ولا b. ده الـ open interval.",
+   "audio": "audio/step-012.wav",
+   "scene_audio": "audio/s02.mp3",
+   "duration_sec": 16.2,
+   "screen_katex": "]a,b[\\;=\\;\\{x:\\;a<x<b\\}",
+   "animation": "A teal segment grows from a to b above the axis, stopping short at both ends with two open circles; the caption becomes ]a,b[.",
+   "visible_blocks": [
+    "nl",
+    "note"
+   ],
+   "wav": "/downloads/speech-20261224-233000.wav",
+   "start_sec": 53.36
+  },
+  {
+   "index": 13,
+   "scene": "s02",
+   "scene_title": "§1.2–1.3 · The real line and intervals",
+   "section": "§1.2–1.3 · The real line and intervals",
+   "step_in_scene": 6,
+   "chip": "[a,b] · closed interval",
+   "line": "لو القوسين مقفولين، الطرفين داخلين: a أصغر من أو يساوي x، و x أصغر من أو يساوي b. ده الـ closed interval، وبنكتبه أقواس مربعة.",
+   "audio": "audio/step-013.wav",
+   "scene_audio": "audio/s02.mp3",
+   "duration_sec": 12.24,
+   "screen_katex": "[a,b]\\;=\\;\\{x:\\;a\\le x\\le b\\}",
+   "animation": "The two open circles animate into solid end-bars (the caps snap shut), so the same segment now reads [a,b].",
+   "visible_blocks": [
+    "nl",
+    "note"
+   ],
+   "wav": "/downloads/speech-20261224-233010.wav",
+   "start_sec": 69.56
+  },
+  {
+   "index": 14,
+   "scene": "s02",
+   "scene_title": "§1.2–1.3 · The real line and intervals",
+   "section": "§1.2–1.3 · The real line and intervals",
+   "step_in_scene": 7,
+   "chip": "half-open intervals",
+   "line": "وفيه النص مقفول والنص مفتوح، زي a مقفول و b مفتوح، أو العكس. الفرق كله في القوس، وهو اللي بيحدد هل النقطة في الحل ولا لأ.",
+   "audio": "audio/step-014.wav",
+   "scene_audio": "audio/s02.mp3",
+   "duration_sec": 11.24,
+   "screen_katex": "[a,b[\\quad\\text{and}\\quad ]a,b]",
+   "animation": "The segment splits into two half-open examples, one on each side of the axis, each with one cap shut and one open circle.",
+   "visible_blocks": [
+    "nl",
+    "note"
+   ],
+   "wav": "/downloads/speech-20261224-233017.wav",
+   "start_sec": 81.8
+  },
+  {
+   "index": 15,
+   "scene": "s02",
+   "scene_title": "§1.2–1.3 · The real line and intervals",
+   "section": "§1.2–1.3 · The real line and intervals",
+   "step_in_scene": 8,
+   "chip": "infinite intervals",
+   "line": "ولو الطرف infinity، بنكتب من a لـ infinity، أو من minus infinity لـ b. و infinity مش رقم، ده رمز إننا مكملين لحد ما نخلص، فمينفعش أبداً أقفل عليه قوس.",
+   "audio": "audio/step-015.wav",
+   "scene_audio": "audio/s02.mp3",
+   "duration_sec": 13.8,
+   "screen_katex": "]a,\\infty[\\quad\\text{and}\\quad ]-\\infty,b]",
+   "animation": "The segments become two rays: the right ray sweeps out to the arrowhead, the left ray sweeps to the left edge, with the ∞ note under them.",
+   "visible_blocks": [
+    "nl",
+    "note"
+   ],
+   "wav": "/downloads/speech-20261224-233026.wav",
+   "start_sec": 93.04
+  },
+  {
+   "index": 16,
+   "scene": "s03",
+   "scene_title": "§1.4 · Exponents",
+   "section": "§1.4 · Exponents",
+   "step_in_scene": 1,
+   "chip": "§1.4 · exponents",
+   "line": "بعد كده الـ exponents، وقواعدها بتحل مسائل كتير في ثانية. القاعدة كلها مبنية على حاجة واحدة: الأساس ثابت، والأس بيتحرك.",
+   "audio": "audio/step-016.wav",
+   "scene_audio": "audio/s03.mp3",
+   "duration_sec": 11.44,
+   "screen_katex": "a^{m}\\cdot a^{n}=a^{m+n}",
+   "animation": "The first law a^m·a^n=a^{m+n} writes itself on the board, superscripts landing last.",
+   "visible_blocks": [
+    "l1"
+   ],
+   "wav": "/downloads/speech-20261224-233034.wav",
+   "start_sec": 0.0
+  },
+  {
+   "index": 17,
+   "scene": "s03",
+   "scene_title": "§1.4 · Exponents",
+   "section": "§1.4 · Exponents",
+   "step_in_scene": 2,
+   "chip": "multiply · add the powers",
+   "line": "أول قانون: لو بتضرب والأساس واحد، تجمع الأسس. a أس m في a أس n يساوي a أس m plus n. مثال: two cubed في two to the five يساوي two to the eight، لأن three plus five بeight.",
+   "audio": "audio/step-017.wav",
+   "scene_audio": "audio/s03.mp3",
+   "duration_sec": 18.12,
+   "screen_katex": "2^{3}\\cdot 2^{5}=2^{8}",
+   "animation": "The numeric example 2³·2⁵=2⁸ slides in under the law; as \"three plus five\" is said, the two exponents 3 and 5 lift off, travel together and merge into 8 above the equals sign.",
+   "visible_blocks": [
+    "l1",
+    "ex1"
+   ],
+   "wav": "/downloads/speech-20261224-233044.wav",
+   "start_sec": 11.44
+  },
+  {
+   "index": 18,
+   "scene": "s03",
+   "scene_title": "§1.4 · Exponents",
+   "section": "§1.4 · Exponents",
+   "step_in_scene": 3,
+   "chip": "power of a power",
+   "line": "تاني قانون: أس فوق أس، تضربهم. a أس m، الكل أس n، يساوي a أس m n. مش تجمع، تضرب.",
+   "audio": "audio/step-018.wav",
+   "scene_audio": "audio/s03.mp3",
+   "duration_sec": 13.2,
+   "screen_katex": "\\left(a^{m}\\right)^{n}=a^{mn}",
+   "animation": "The law (a^m)^n=a^{mn} drops in from above onto the previous line (which dims); the two exponents slide into each other to form the product mn.",
+   "visible_blocks": [
+    "l1",
+    "ex1",
+    "l2"
+   ],
+   "wav": "/downloads/speech-20261224-233052.wav",
+   "start_sec": 29.56
+  },
+  {
+   "index": 19,
+   "scene": "s03",
+   "scene_title": "§1.4 · Exponents",
+   "section": "§1.4 · Exponents",
+   "step_in_scene": 4,
+   "chip": "power of a product",
+   "line": "تالت قانون: لو الأساس حاصل ضرب، الأس بيروح للاتنين. a b، الكل أس m، يساوي a أس m في b أس m.",
+   "audio": "audio/step-019.wav",
+   "scene_audio": "audio/s03.mp3",
+   "duration_sec": 11.0,
+   "screen_katex": "(ab)^{m}=a^{m}b^{m}",
+   "animation": "The product law appears: a and b separate out of the brackets and each takes a copy of the exponent m, which flies to both.",
+   "visible_blocks": [
+    "l1",
+    "ex1",
+    "l2",
+    "l3"
+   ],
+   "wav": "/downloads/speech-20261224-233059.wav",
+   "start_sec": 42.76
+  },
+  {
+   "index": 20,
+   "scene": "s03",
+   "scene_title": "§1.4 · Exponents",
+   "section": "§1.4 · Exponents",
+   "step_in_scene": 5,
+   "chip": "zero and negative powers",
+   "line": "ورابع: أي حاجة مش صفر، أسها zero، تساوي one. وليه؟ لأن a أس n على a أس n يساوي a أس zero، وأي حاجة على نفسها one.",
+   "audio": "audio/step-020.wav",
+   "scene_audio": "audio/s03.mp3",
+   "duration_sec": 14.04,
+   "screen_katex": "a^{0}=1\\qquad a^{-n}=\\frac{1}{a^{n}}",
+   "animation": "a⁰=1 lands with a pulse; the negative-power rule slides in beside it, and the 1/aⁿ fraction builds itself (bar draws, denominator drops in).",
+   "visible_blocks": [
+    "l1",
+    "ex1",
+    "l2",
+    "l3",
+    "l4"
+   ],
+   "wav": "/downloads/speech-20261224-233108.wav",
+   "start_sec": 53.76
+  },
+  {
+   "index": 21,
+   "scene": "s03",
+   "scene_title": "§1.4 · Exponents",
+   "section": "§1.4 · Exponents",
+   "step_in_scene": 6,
+   "chip": "rational powers",
+   "line": "وخامس: الأس السالب مش معناه رقم سالب، معناه مقلوب. a أس minus n يساوي one over a أس n. والكسري جذر: a أس one over n يساوي الـ n-th root of a.",
+   "audio": "audio/step-021.wav",
+   "scene_audio": "audio/s03.mp3",
+   "duration_sec": 18.0,
+   "screen_katex": "a^{\\frac{1}{n}}=\\sqrt[n]{a}\\qquad a^{\\frac{m}{n}}=\\sqrt[n]{a^{m}}",
+   "animation": "The fractional-power law appears and the radical sign draws over a; then the m slides up inside the root as an exponent.",
+   "visible_blocks": [
+    "l1",
+    "ex1",
+    "l2",
+    "l3",
+    "l4",
+    "l5"
+   ],
+   "wav": "/downloads/speech-20261224-233117.wav",
+   "start_sec": 67.8
+  },
+  {
+   "index": 22,
+   "scene": "s04",
+   "scene_title": "§1.5 · Algebraic identities",
+   "section": "§1.5 · Algebraic identities",
+   "step_in_scene": 1,
+   "chip": "§1.5 · identities",
+   "line": "دلوقتي الـ algebraic identities. خد بالك من الفرق: الـ identity مساواة صحيحة لأي قيمة، مش معادلة بندور على حلّها.",
+   "audio": "audio/step-022.wav",
+   "scene_audio": "audio/s04.mp3",
+   "duration_sec": 10.0,
+   "screen_katex": "\\text{true for every value of }a,b",
+   "animation": "Caption \"true for every value of a, b\" fades in and holds for a beat, distinguishing identity from equation.",
+   "visible_blocks": [
+    "d0"
+   ],
+   "wav": "/downloads/speech-20261224-233125.wav",
+   "start_sec": 0.0
+  },
+  {
+   "index": 23,
+   "scene": "s04",
+   "scene_title": "§1.5 · Algebraic identities",
+   "section": "§1.5 · Algebraic identities",
+   "step_in_scene": 2,
+   "chip": "square of a sum",
+   "line": "أشهر واحدة: a plus b، الكل squared، يساوي a squared plus two a b plus b squared. الحد اللي في النص، two a b، هو اللي الناس بتنساه.",
+   "audio": "audio/step-023.wav",
+   "scene_audio": "audio/s04.mp3",
+   "duration_sec": 13.56,
+   "screen_katex": "(a+b)^{2}=a^{2}+2ab+b^{2}",
+   "animation": "(a+b)²=a²+2ab+b² writes itself; when the middle term is named, 2ab slides in from the right, drops into the centre of the right-hand side and pulses twice.",
+   "visible_blocks": [
+    "d0",
+    "i1"
+   ],
+   "wav": "/downloads/speech-20261224-233133.wav",
+   "start_sec": 10.0
+  },
+  {
+   "index": 24,
+   "scene": "s04",
+   "scene_title": "§1.5 · Algebraic identities",
+   "section": "§1.5 · Algebraic identities",
+   "step_in_scene": 3,
+   "chip": "square of a difference",
+   "line": "ولو الإشارة سالبة: a minus b، الكل squared، يساوي a squared minus two a b plus b squared. نفس الحكاية، بس الحد اللي في النص سالب.",
+   "audio": "audio/step-024.wav",
+   "scene_audio": "audio/s04.mp3",
+   "duration_sec": 13.68,
+   "screen_katex": "(a-b)^{2}=a^{2}-2ab+b^{2}",
+   "animation": "(a−b)² appears below; the middle term now enters with a red minus sign that spins once before settling.",
+   "visible_blocks": [
+    "d0",
+    "i1",
+    "i2"
+   ],
+   "wav": "/downloads/speech-20261224-233141.wav",
+   "start_sec": 23.56
+  },
+  {
+   "index": 25,
+   "scene": "s04",
+   "scene_title": "§1.5 · Algebraic identities",
+   "section": "§1.5 · Algebraic identities",
+   "step_in_scene": 4,
+   "chip": "difference of two squares",
+   "line": "والفرق بين مربعين: a plus b في a minus b يساوي a squared minus b squared. الحدين اللي في النص بيروحوا، وده اللي بيخليها أسرع طريقة في التحليل.",
+   "audio": "audio/step-025.wav",
+   "scene_audio": "audio/s04.mp3",
+   "duration_sec": 14.68,
+   "screen_katex": "(a+b)(a-b)=a^{2}-b^{2}",
+   "animation": "The difference of squares enters; as \"the middle terms cancel\" is said, the two middle terms appear briefly in the centre and strike through themselves, leaving a²−b².",
+   "visible_blocks": [
+    "d0",
+    "i1",
+    "i2",
+    "i3"
+   ],
+   "wav": "/downloads/speech-20261224-233150.wav",
+   "start_sec": 37.24
+  },
+  {
+   "index": 26,
+   "scene": "s04",
+   "scene_title": "§1.5 · Algebraic identities",
+   "section": "§1.5 · Algebraic identities",
+   "step_in_scene": 5,
+   "chip": "product of two binomials",
+   "line": "ولو الاتنين x زائد رقم: x plus a في x plus b يساوي x squared، plus a plus b في x، plus a b. بتجمع في الوسط وتضرب في الآخر.",
+   "audio": "audio/step-026.wav",
+   "scene_audio": "audio/s04.mp3",
+   "duration_sec": 16.8,
+   "screen_katex": "(x+a)(x+b)=x^{2}+(a+b)x+ab",
+   "animation": "(x+a)(x+b) appears; the a and b slide down from the brackets into the middle coefficient, and then the a·b slides to the end term.",
+   "visible_blocks": [
+    "d0",
+    "i1",
+    "i2",
+    "i3",
+    "i4"
+   ],
+   "wav": "/downloads/speech-20261224-233200.wav",
+   "start_sec": 51.92
+  },
+  {
+   "index": 27,
+   "scene": "s04",
+   "scene_title": "§1.5 · Algebraic identities",
+   "section": "§1.5 · Algebraic identities",
+   "step_in_scene": 6,
+   "chip": "worked example",
+   "line": "مثال: x plus three y في x plus four y. الوسط: three y plus four y، يبقى seven x y. والآخر: three y في four y، يبقى twelve y squared.",
+   "audio": "audio/step-027.wav",
+   "scene_audio": "audio/s04.mp3",
+   "duration_sec": 15.4,
+   "screen_katex": "\\phantom{(x+3y)(x+4y)}=x^{2}+(3y+4y)x+(3y)(4y)\\quad (x+3y)(x+4y)=x^{2}+7xy+12y^{2}",
+   "animation": "The worked example appears in two beats: first the unsimplified line with (3y+4y)x+(3y)(4y); then each bracket resolves in place — 3y+4y becomes 7xy, 3y·4y becomes 12y².",
+   "visible_blocks": [
+    "i1",
+    "i2",
+    "i3",
+    "i4",
+    "ex2",
+    "ex"
+   ],
+   "wav": "/downloads/speech-20261224-233210.wav",
+   "start_sec": 68.72
+  },
+  {
+   "index": 28,
+   "scene": "s04",
+   "scene_title": "§1.5 · Algebraic identities",
+   "section": "§1.5 · Algebraic identities",
+   "step_in_scene": 7,
+   "chip": "caution",
+   "line": "وأهم تحذير في الفصل كله: a plus b، الكل squared، مش يساوي a squared plus b squared. جرّب three و four: three plus four، الكل squared، forty nine. لكن nine plus sixteen، twenty five. فرق أربعة وعشرين، وده اللي بيضيّع درجات.",
+   "audio": "audio/step-028.wav",
+   "scene_audio": "audio/s04.mp3",
+   "duration_sec": 20.12,
+   "screen_katex": "(a+b)^{2}\\;\\neq\\;a^{2}+b^{2}\\quad (3+4)^{2}=49\\;\\neq\\;9+16=25",
+   "animation": "All identities dim and slide up; the false statement (a+b)²≠a²+b² lands large, then the numbers 49≠25 strike through in red, with the difference 24 called out under it.",
+   "visible_blocks": [
+    "bad",
+    "bad2"
+   ],
+   "wav": "/downloads/speech-20261224-233219.wav",
+   "start_sec": 84.12
+  },
+  {
+   "index": 29,
+   "scene": "s05",
+   "scene_title": "§1.6 · Linear equations",
+   "section": "§1.6 · Linear equations",
+   "step_in_scene": 1,
+   "chip": "§1.6 · definition",
+   "line": "الـ linear equation: أي معادلة تنفع تكتبها a x plus b يساوي zero، و a مش بيساوي zero. لو a صفر، الـ x بتختفي، ومش معادلة من الدرجة الأولى.",
+   "audio": "audio/step-029.wav",
+   "scene_audio": "audio/s05.mp3",
+   "duration_sec": 12.32,
+   "screen_katex": "ax+b=0,\\qquad a\\neq 0",
+   "animation": "ax+b=0 writes itself; the condition a≠0 slides in under it and pulses (the \"why\" is spoken here).",
+   "visible_blocks": [
+    "d1"
+   ],
+   "wav": "/downloads/speech-20261224-233227.wav",
+   "start_sec": 0.0
+  },
+  {
+   "index": 30,
+   "scene": "s05",
+   "scene_title": "§1.6 · Linear equations",
+   "section": "§1.6 · Linear equations",
+   "step_in_scene": 2,
+   "chip": "solution",
+   "line": "والـ solution هي رقم x zero بيخلي الطرفين متساويين. مثال: two x plus three يساوي zero. الحل x يساوي minus three over two، وحل واحد بس.",
+   "audio": "audio/step-030.wav",
+   "scene_audio": "audio/s05.mp3",
+   "duration_sec": 16.68,
+   "screen_katex": "2x+3=0\\;\\Longrightarrow\\;x_{0}=-\\tfrac{3}{2}",
+   "animation": "The example 2x+3=0 appears and the solution x₀=−3/2 slides out of it with an arrow, landing to the right.",
+   "visible_blocks": [
+    "d1",
+    "d2"
+   ],
+   "wav": "/downloads/speech-20261224-233236.wav",
+   "start_sec": 12.32
+  },
+  {
+   "index": 31,
+   "scene": "s05",
+   "scene_title": "§1.6 · Linear equations",
+   "section": "§1.6 · Linear equations",
+   "step_in_scene": 3,
+   "chip": "add to both sides",
+   "line": "وعلشان أحل، بستخدم خصائص المساواة. الأولى: لو a يساوي b، يبقى a plus c يساوي b plus c. أضيف نفس الرقم على الطرفين، والمساواة بتفضل.",
+   "audio": "audio/step-031.wav",
+   "scene_audio": "audio/s05.mp3",
+   "duration_sec": 12.68,
+   "screen_katex": "a=b\\;\\Longrightarrow\\;a+c=b+c",
+   "animation": "The equality property appears; a \"+c\" token drops onto both sides simultaneously, mirrored left and right, then both sides settle.",
+   "visible_blocks": [
+    "d1",
+    "d2",
+    "p1"
+   ],
+   "wav": "/downloads/speech-20261224-233244.wav",
+   "start_sec": 29.0
+  },
+  {
+   "index": 32,
+   "scene": "s05",
+   "scene_title": "§1.6 · Linear equations",
+   "section": "§1.6 · Linear equations",
+   "step_in_scene": 4,
+   "chip": "and the converse",
+   "line": "والتاني، وهو الأهم: العكس صحيح كمان. لو a plus c يساوي b plus c، يبقى a يساوي b. يعني أقدر أشيل نفس الحاجة من الطرفين.",
+   "audio": "audio/step-032.wav",
+   "scene_audio": "audio/s05.mp3",
+   "duration_sec": 12.0,
+   "screen_katex": "a+c=b+c\\;\\Longrightarrow\\;a=b",
+   "animation": "The converse arrow draws itself from right to left (visually reversing the previous step), showing the step can be undone.",
+   "visible_blocks": [
+    "d1",
+    "d2",
+    "p1",
+    "p2"
+   ],
+   "wav": "/downloads/speech-20261224-233252.wav",
+   "start_sec": 41.68
+  },
+  {
+   "index": 33,
+   "scene": "s05",
+   "scene_title": "§1.6 · Linear equations",
+   "section": "§1.6 · Linear equations",
+   "step_in_scene": 5,
+   "chip": "if and only if",
+   "line": "والاتنين مع بعض بيعملوا if and only if. ده معناه إن الخطوة رايحة جاية، مش اتجاه واحد بس. وعشان كده بنكتب السهم بسهمين.",
+   "audio": "audio/step-033.wav",
+   "scene_audio": "audio/s05.mp3",
+   "duration_sec": 12.28,
+   "screen_katex": "a=b\\iff a+c=b+c",
+   "animation": "The two arrows join into one double-headed ⟺ that snaps into place with a pulse.",
+   "visible_blocks": [
+    "d1",
+    "d2",
+    "p1",
+    "p2",
+    "p3"
+   ],
+   "wav": "/downloads/speech-20261224-233300.wav",
+   "start_sec": 53.68
+  },
+  {
+   "index": 34,
+   "scene": "s05",
+   "scene_title": "§1.6 · Linear equations",
+   "section": "§1.6 · Linear equations",
+   "step_in_scene": 6,
+   "chip": "multiply both sides",
+   "line": "ونفس الحكاية في الضرب: a يساوي b يبقى a c يساوي b c، بشرط إن c مش بيساوي zero.",
+   "audio": "audio/step-034.wav",
+   "scene_audio": "audio/s05.mp3",
+   "duration_sec": 9.0,
+   "screen_katex": "a=b\\iff ac=bc\\quad(c\\neq 0)",
+   "animation": "The multiplication property appears with the condition (c≠0) attached; the condition is highlighted in red and pulses.",
+   "visible_blocks": [
+    "d1",
+    "d2",
+    "p1",
+    "p2",
+    "p3",
+    "p4"
+   ],
+   "wav": "/downloads/speech-20261224-233308.wav",
+   "start_sec": 65.96
+  },
+  {
+   "index": 35,
+   "scene": "s05",
+   "scene_title": "§1.6 · Linear equations",
+   "section": "§1.6 · Linear equations",
+   "step_in_scene": 7,
+   "chip": "why c ≠ 0",
+   "line": "وليه الشرط ده؟ عشان لو c يساوي zero، أي حاجة في zero بتساوي zero. two في zero يساوي five في zero، وده مش معناه إن two يساوي five. المعلومات بتضيع، فممنوع.",
+   "audio": "audio/step-035.wav",
+   "scene_audio": "audio/s05.mp3",
+   "duration_sec": 14.28,
+   "screen_katex": "2\\cdot 0=5\\cdot 0\\;\\;\\not\\Longrightarrow\\;\\;2=5",
+   "animation": "The counterexample 2·0=5·0 appears, then the implied conclusion 2=5 tries to appear and is struck through in red as the \"information is lost\" point is made.",
+   "visible_blocks": [
+    "d1",
+    "d2",
+    "p1",
+    "p2",
+    "p3",
+    "p4",
+    "p5"
+   ],
+   "wav": "/downloads/speech-20261224-233316.wav",
+   "start_sec": 74.96
+  },
+  {
+   "index": 36,
+   "scene": "s06",
+   "scene_title": "§1.7 · Quadratic equations",
+   "section": "§1.7 · Quadratic equations",
+   "step_in_scene": 1,
+   "chip": "§1.7 · definition",
+   "line": "الـ quadratic equation: a x squared plus b x plus c يساوي zero، و a مش صفر. وليه الشرط؟ عشان لو a صفر، بتبقى linear، مش quadratic.",
+   "audio": "audio/step-036.wav",
+   "scene_audio": "audio/s06.mp3",
+   "duration_sec": 14.52,
+   "screen_katex": "ax^{2}+bx+c=0,\\qquad a\\neq 0",
+   "animation": "ax²+bx+c=0 writes itself; a≠0 slides under it and the \"a\" pulses as the condition is spoken.",
+   "visible_blocks": [
+    "q0"
+   ],
+   "wav": "/downloads/speech-20261224-233324.wav",
+   "start_sec": 0.0
+  },
+  {
+   "index": 37,
+   "scene": "s06",
+   "scene_title": "§1.7 · Quadratic equations",
+   "section": "§1.7 · Quadratic equations",
+   "step_in_scene": 2,
+   "chip": "three methods",
+   "line": "وفيه تلات طرق للحل، وكلهم بيوصلوا لنفس الحل: التحليل، والقانون، وإكمال المربع. اختار الأسرع في المسألة اللي قدامك.",
+   "audio": "audio/step-037.wav",
+   "scene_audio": "audio/s06.mp3",
+   "duration_sec": 11.24,
+   "screen_katex": "\\text{I · factorization}\\quad \\text{II · formula}\\quad \\text{III · completing the square}",
+   "animation": "Three boxes slide in side by side (I factorization, II formula, III completing the square), each entering with a slight stagger.",
+   "visible_blocks": [
+    "q0",
+    "m3"
+   ],
+   "wav": "/downloads/speech-20261224-233332.wav",
+   "start_sec": 14.52
+  },
+  {
+   "index": 38,
+   "scene": "s06",
+   "scene_title": "§1.7 · Quadratic equations",
+   "section": "§1.7 · Quadratic equations",
+   "step_in_scene": 3,
+   "chip": "I · factorization",
+   "line": "الطريقة الأولى، factorization: لو قدرت أكتبها x minus alpha في x minus beta يساوي zero، يبقى الحل alpha و beta. لأن حاصل الضرب بيساوي zero يعني واحد منهم على الأقل صفر.",
+   "audio": "audio/step-038.wav",
+   "scene_audio": "audio/s06.mp3",
+   "duration_sec": 15.72,
+   "screen_katex": "ax^{2}+bx+c=(x-\\alpha)(x-\\beta)=0",
+   "animation": "Box I expands; the factored form (x−α)(x−β)=0 appears and the two roots α, β drop out of the brackets.",
+   "visible_blocks": [
+    "q0",
+    "f1"
+   ],
+   "wav": "/downloads/speech-20261224-233341.wav",
+   "start_sec": 25.76
+  },
+  {
+   "index": 39,
+   "scene": "s06",
+   "scene_title": "§1.7 · Quadratic equations",
+   "section": "§1.7 · Quadratic equations",
+   "step_in_scene": 4,
+   "chip": "II · quadratic formula",
+   "line": "الطريقة التانية، القانون، وهو اللي بيشتغل دايماً: x يساوي minus b plus or minus root of b squared minus four a c، الكل على two a.",
+   "audio": "audio/step-039.wav",
+   "scene_audio": "audio/s06.mp3",
+   "duration_sec": 12.24,
+   "screen_katex": "\\alpha,\\beta=\\frac{-b\\pm\\sqrt{b^{2}-4ac}}{2a}",
+   "animation": "Box II expands; the formula writes itself, the radical drawing first, then ±b, then the fraction 2a.",
+   "visible_blocks": [
+    "q0",
+    "f1",
+    "f2"
+   ],
+   "wav": "/downloads/speech-20261224-233351.wav",
+   "start_sec": 41.48
+  },
+  {
+   "index": 40,
+   "scene": "s06",
+   "scene_title": "§1.7 · Quadratic equations",
+   "section": "§1.7 · Quadratic equations",
+   "step_in_scene": 5,
+   "chip": "III · completing the square",
+   "line": "الطريقة التالتة، completing the square: x squared plus B x plus c، أحوّلها لـ x plus B over two، الكل squared، minus B over two squared، plus c. الفكرة إني أعمل مربع كامل، وبعدين آخد الجذر.",
+   "audio": "audio/step-040.wav",
+   "scene_audio": "audio/s06.mp3",
+   "duration_sec": 20.04,
+   "screen_katex": "x^{2}+Bx+c=\\left(x+\\tfrac{B}{2}\\right)^{2}-\\left(\\tfrac{B}{2}\\right)^{2}+c",
+   "animation": "Box III expands; the completing-square identity assembles — the Bx term splits into two halves that slide into the bracket, and the correction term appears outside.",
+   "visible_blocks": [
+    "q0",
+    "f1",
+    "f2",
+    "f3"
+   ],
+   "wav": "/downloads/speech-20261224-233401.wav",
+   "start_sec": 53.72
+  },
+  {
+   "index": 41,
+   "scene": "s06",
+   "scene_title": "§1.7 · Quadratic equations",
+   "section": "§1.7 · Quadratic equations",
+   "step_in_scene": 6,
+   "chip": "the discriminant",
+   "line": "واللي جوه الـ root، b squared minus four a c، اسمه discriminant، وهو اللي بيقولك قبل ما تحل: عندك كام حل؟",
+   "audio": "audio/step-041.wav",
+   "scene_audio": "audio/s06.mp3",
+   "duration_sec": 8.68,
+   "screen_katex": "\\Delta=b^{2}-4ac",
+   "animation": "Everything clears; Δ=b²−4ac appears alone and pulses as the name \"discriminant\" is said.",
+   "visible_blocks": [
+    "q0",
+    "disc"
+   ],
+   "wav": "/downloads/speech-20261224-233408.wav",
+   "start_sec": 73.76
+  },
+  {
+   "index": 42,
+   "scene": "s06",
+   "scene_title": "§1.7 · Quadratic equations",
+   "section": "§1.7 · Quadratic equations",
+   "step_in_scene": 7,
+   "chip": "Δ > 0 · two roots",
+   "line": "لو أكبر من zero: جذرين حقيقيين مختلفين، والقطع بيقطع المحور في نقطتين.",
+   "audio": "audio/step-042.wav",
+   "scene_audio": "audio/s06.mp3",
+   "duration_sec": 6.72,
+   "screen_katex": "y=(x+1)(x-2),\\quad \\Delta>0",
+   "animation": "A parabola rises from the axis with two branches; it cuts the axis at α and β, and the two crossing points pop as they are named.",
+   "visible_blocks": [
+    "q0",
+    "pl1"
+   ],
+   "wav": "/downloads/speech-20261224-233415.wav",
+   "start_sec": 82.44
+  },
+  {
+   "index": 43,
+   "scene": "s06",
+   "scene_title": "§1.7 · Quadratic equations",
+   "section": "§1.7 · Quadratic equations",
+   "step_in_scene": 8,
+   "chip": "Δ = 0 · double root",
+   "line": "لو يساوي zero: جذر واحد مكرر، alpha يساوي minus b over two a، والقطع بيلمس المحور في نقطة واحدة.",
+   "audio": "audio/step-043.wav",
+   "scene_audio": "audio/s06.mp3",
+   "duration_sec": 13.88,
+   "screen_katex": "y=(x-1)^{2},\\quad \\Delta=0",
+   "animation": "The same parabola slides down until it touches the axis at a single point α; the two roots visually merge into one.",
+   "visible_blocks": [
+    "q0",
+    "pl2"
+   ],
+   "wav": "/downloads/speech-20261224-233424.wav",
+   "start_sec": 89.16
+  },
+  {
+   "index": 44,
+   "scene": "s06",
+   "scene_title": "§1.7 · Quadratic equations",
+   "section": "§1.7 · Quadratic equations",
+   "step_in_scene": 9,
+   "chip": "Δ < 0 · no real root",
+   "line": "ولو أصغر من zero: مفيش حل حقيقي خالص، والقطع كله فوق المحور.",
+   "audio": "audio/step-044.wav",
+   "scene_audio": "audio/s06.mp3",
+   "duration_sec": 7.52,
+   "screen_katex": "y=x^{2}+1,\\quad \\Delta<0",
+   "animation": "The parabola lifts clear of the axis entirely, and the missing roots are shown as two hollow rings that fade out.",
+   "visible_blocks": [
+    "q0",
+    "pl3"
+   ],
+   "wav": "/downloads/speech-20261224-233431.wav",
+   "start_sec": 103.04
+  },
+  {
+   "index": 45,
+   "scene": "s06",
+   "scene_title": "§1.7 · Quadratic equations",
+   "section": "§1.7 · Quadratic equations",
+   "step_in_scene": 10,
+   "chip": "worked · formula",
+   "line": "مثال بالقانون: two x squared minus three x minus five يساوي zero. الـ discriminant: nine plus forty، يبقى forty nine. الجذر seven. يبقى x يساوي three plus or minus seven على four: خمسة على اتنين، و minus one.",
+   "audio": "audio/step-045.wav",
+   "scene_audio": "audio/s06.mp3",
+   "duration_sec": 24.56,
+   "screen_katex": "2x^{2}-3x-5=0\\;\\Longrightarrow\\;\\Delta=9+40=49\\quad x=\\frac{3\\pm 7}{4}\\;\\Longrightarrow\\;x=\\tfrac{5}{2}\\;\\text{or}\\;x=-1",
+   "animation": "The formula example builds in two beats: Δ=49 appears, then the two roots 5/2 and −1 drop out of the ± as the split is spoken.",
+   "visible_blocks": [
+    "q0",
+    "w1",
+    "w2"
+   ],
+   "wav": "/downloads/speech-20261224-233441.wav",
+   "start_sec": 110.56
+  },
+  {
+   "index": 46,
+   "scene": "s06",
+   "scene_title": "§1.7 · Quadratic equations",
+   "section": "§1.7 · Quadratic equations",
+   "step_in_scene": 11,
+   "chip": "worked · factorization",
+   "line": "ومثال بالتحليل: x squared plus five x plus six يساوي zero. رقمين ضربهم six وجمعهم five: two و three. يبقى x plus two في x plus three، والحل minus two و minus three.",
+   "audio": "audio/step-046.wav",
+   "scene_audio": "audio/s06.mp3",
+   "duration_sec": 19.8,
+   "screen_katex": "x^{2}+5x+6=(x+2)(x+3)=0\\quad x=-2\\;\\text{or}\\;x=-3",
+   "animation": "The factorization example builds: the two numbers 2 and 3 fly into the brackets, then the two roots slide out of each bracket.",
+   "visible_blocks": [
+    "q0",
+    "w3",
+    "w4"
+   ],
+   "wav": "/downloads/speech-20261224-233451.wav",
+   "start_sec": 135.12
+  },
+  {
+   "index": 47,
+   "scene": "s07",
+   "scene_title": "§1.8 · Inequalities",
+   "section": "§1.8 · Inequalities",
+   "step_in_scene": 1,
+   "chip": "§1.8 · what an inequality is",
+   "line": "دلوقتي الـ inequalities، ودي أهم حاجة في الفصل. الـ inequality جملة فيها أصغر من، أو أكبر من، أو أصغر من أو يساوي، أو أكبر من أو يساوي، أو لا يساوي.",
+   "audio": "audio/step-047.wav",
+   "scene_audio": "audio/s07.mp3",
+   "duration_sec": 13.92,
+   "screen_katex": "5<6,\\qquad x+7\\le y+8,\\qquad \\frac{1}{x+5}\\neq\\frac{x+7}{4}",
+   "animation": "Three sample inequalities write themselves in one row and hold.",
+   "visible_blocks": [
+    "d0"
+   ],
+   "wav": "/downloads/speech-20261224-233500.wav",
+   "start_sec": 0.0
+  },
+  {
+   "index": 48,
+   "scene": "s07",
+   "scene_title": "§1.8 · Inequalities",
+   "section": "§1.8 · Inequalities",
+   "step_in_scene": 2,
+   "chip": "the solution is a set",
+   "line": "والفرق عن المعادلة إن الحل مش رقم واحد، الحل مجموعة أرقام، interval. وعشان كده آخر خطوة في أي مسألة: تكتب الـ S.S. وترسمها على الخط.",
+   "audio": "audio/step-048.wav",
+   "scene_audio": "audio/s07.mp3",
+   "duration_sec": 11.56,
+   "screen_katex": "S.S.=\\text{an interval, not a number}",
+   "animation": "They clear; the words \"S.S. = an interval, not a number\" appear, and a small interval bracket pair draws around the \"interval\" word.",
+   "visible_blocks": [
+    "d1"
+   ],
+   "wav": "/downloads/speech-20261224-233507.wav",
+   "start_sec": 13.92
+  },
+  {
+   "index": 49,
+   "scene": "s07",
+   "scene_title": "§1.8 · Inequalities",
+   "section": "§1.8 · Inequalities",
+   "step_in_scene": 3,
+   "chip": "adding keeps the sign",
+   "line": "الخصائص: لو a أكبر من أو يساوي b، يبقى a plus c أكبر من أو يساوي b plus c. الجمع والطرح مش بيغيّروا الإشارة أبداً.",
+   "audio": "audio/step-049.wav",
+   "scene_audio": "audio/s07.mp3",
+   "duration_sec": 11.88,
+   "screen_katex": "a\\ge b\\;\\Longrightarrow\\;a+c\\ge b+c",
+   "animation": "The addition property appears; a \"+c\" token drops onto both sides at once, mirrored.",
+   "visible_blocks": [
+    "p1"
+   ],
+   "wav": "/downloads/speech-20261224-233515.wav",
+   "start_sec": 25.48
+  },
+  {
+   "index": 50,
+   "scene": "s07",
+   "scene_title": "§1.8 · Inequalities",
+   "section": "§1.8 · Inequalities",
+   "step_in_scene": 4,
+   "chip": "× positive · same sign",
+   "line": "ولو ضربت في c موجب: a c أكبر من أو يساوي b c. الإشارة زي ما هي.",
+   "audio": "audio/step-050.wav",
+   "scene_audio": "audio/s07.mp3",
+   "duration_sec": 9.88,
+   "screen_katex": "a\\ge b\\;\\Longrightarrow\\;ac\\ge bc\\quad(c\\ge 0)",
+   "animation": "The ×positive rule appears with a green tick beside c≥0, showing the sign is preserved.",
+   "visible_blocks": [
+    "p1",
+    "p2"
+   ],
+   "wav": "/downloads/speech-20261224-233523.wav",
+   "start_sec": 37.36
+  },
+  {
+   "index": 51,
+   "scene": "s07",
+   "scene_title": "§1.8 · Inequalities",
+   "section": "§1.8 · Inequalities",
+   "step_in_scene": 5,
+   "chip": "× negative · the sign flips",
+   "line": "لكن لو ضربت في c سالب: الإشارة بتتقلب. a c أصغر من أو يساوي b c. أكبر من بقيت أصغر من.",
+   "audio": "audio/step-051.wav",
+   "scene_audio": "audio/s07.mp3",
+   "duration_sec": 9.68,
+   "screen_katex": "a\\ge b\\;\\Longrightarrow\\;ac\\le bc\\quad(c\\le 0)",
+   "animation": "The ×negative rule appears; the ≥ sign visibly rotates 180° into ≤ (a real flip, not a swap), and the new sign lands in red.",
+   "visible_blocks": [
+    "p1",
+    "p2",
+    "p3"
+   ],
+   "wav": "/downloads/speech-20261224-233530.wav",
+   "start_sec": 47.24
+  },
+  {
+   "index": 52,
+   "scene": "s07",
+   "scene_title": "§1.8 · Inequalities",
+   "section": "§1.8 · Inequalities",
+   "step_in_scene": 6,
+   "chip": "division flips too",
+   "line": "خلّي بالك: القسمة على سالب هي ضرب في سالب، فبرضه بتقلب. ده تقريباً تسعين في المية من غلطات الطلبة في الامتحان.",
+   "audio": "audio/step-052.wav",
+   "scene_audio": "audio/s07.mp3",
+   "duration_sec": 7.88,
+   "screen_katex": "a\\ge b\\;\\Longrightarrow\\;a+c\\ge b+c",
+   "animation": "The flip is repeated on the same line as a pulse, with a small red warning badge \"÷(−) ⇒ flip\" pinned to it.",
+   "visible_blocks": [
+    "p1",
+    "p2",
+    "p3"
+   ],
+   "wav": "/downloads/speech-20261224-233539.wav",
+   "start_sec": 56.92
+  },
+  {
+   "index": 53,
+   "scene": "s07",
+   "scene_title": "§1.8 · Inequalities",
+   "section": "§1.8 · Inequalities",
+   "step_in_scene": 7,
+   "chip": "worked · 3x+1 ≤ 7x−3",
+   "line": "مثال: three x plus one أصغر من أو يساوي seven x minus three. أجمع الحدود: minus four x أصغر من أو يساوي minus four. دلوقتي هقسم على minus four، والإشارة هتقلب.",
+   "audio": "audio/step-053.wav",
+   "scene_audio": "audio/s07.mp3",
+   "duration_sec": 22.88,
+   "screen_katex": "3x+1\\le 7x-3\\;\\Longrightarrow\\;-4x\\le -4",
+   "animation": "The worked inequality writes itself; the −4x ≤ −4 line appears under it as the terms are collected.",
+   "visible_blocks": [
+    "e1"
+   ],
+   "wav": "/downloads/speech-20261224-233549.wav",
+   "start_sec": 64.8
+  },
+  {
+   "index": 54,
+   "scene": "s07",
+   "scene_title": "§1.8 · Inequalities",
+   "section": "§1.8 · Inequalities",
+   "step_in_scene": 8,
+   "chip": "S.S. = [1,∞[",
+   "line": "x أكبر من أو يساوي one، والـ S.S. من one لـ infinity، مقفول عند one. على الخط: نقطة مليانة عند one وسهم لليمين، معناها one نفسها داخلة في الحل.",
+   "audio": "audio/step-054.wav",
+   "scene_audio": "audio/s07.mp3",
+   "duration_sec": 15.2,
+   "screen_katex": "\\div(-4)\\;\\Longrightarrow\\;x\\ge 1,\\qquad S.S.=[1,\\infty[",
+   "animation": "The division happens on screen: −4 and −4 shrink away, the sign flips (rotate), and x ≥ 1 lands. Then a number line slides in underneath, a solid dot lands at 1 and a teal arrow sweeps right to the arrowhead.",
+   "visible_blocks": [
+    "e2",
+    "nl1"
+   ],
+   "wav": "/downloads/speech-20261224-233557.wav",
+   "start_sec": 87.68
+  },
+  {
+   "index": 55,
+   "scene": "s07",
+   "scene_title": "§1.8 · Inequalities",
+   "section": "§1.8 · Inequalities",
+   "step_in_scene": 9,
+   "chip": "open vs solid dot",
+   "line": "والنقطة الفاضية معناها النقطة مش داخلة. زي x أصغر من three: دايرة فاضية عند three وسهم لشمال. ومثال تاني سريع: x plus seven أصغر من أو يساوي two x plus eight، يبقى x أكبر من أو يساوي minus one.",
+   "audio": "audio/step-055.wav",
+   "scene_audio": "audio/s07.mp3",
+   "duration_sec": 18.52,
+   "screen_katex": "x+7\\le 2x+8\\;\\Longrightarrow\\;x\\ge -1",
+   "animation": "The solid dot is contrasted with a hollow one at 3 and a left-pointing arrow; the second example then writes in above the line.",
+   "visible_blocks": [
+    "nl2",
+    "e3"
+   ],
+   "wav": "/downloads/speech-20261224-233607.wav",
+   "start_sec": 102.88
+  },
+  {
+   "index": 56,
+   "scene": "s08",
+   "scene_title": "§1.8 · Compound inequalities",
+   "section": "§1.8 · Compound inequalities",
+   "step_in_scene": 1,
+   "chip": "§1.8 · compound",
+   "line": "الـ compound inequalities: أكتر من متباينة مع بعض، بينهم and أو or. الكلمة الصغيرة دي هي اللي بتحدد شكل الحل كله.",
+   "audio": "audio/step-056.wav",
+   "scene_audio": "audio/s08.mp3",
+   "duration_sec": 9.68,
+   "screen_katex": "x\\le 3\\ \\text{and}\\ x\\ge 1\\;\\iff\\;1\\le x\\le 3",
+   "animation": "The words \"and\" and \"or\" land large on an otherwise empty board, one from each side.",
+   "visible_blocks": [
+    "d0"
+   ],
+   "wav": "/downloads/speech-20261224-233614.wav",
+   "start_sec": 0.0
+  },
+  {
+   "index": 57,
+   "scene": "s08",
+   "scene_title": "§1.8 · Compound inequalities",
+   "section": "§1.8 · Compound inequalities",
+   "step_in_scene": 2,
+   "chip": "and = intersection",
+   "line": "and معناها اللي يحقق الاتنين مع بعض، يعني التقاطع. x أصغر من أو يساوي three، و x أكبر من أو يساوي one: الحل من one لـ three، والطرفين داخلين.",
+   "audio": "audio/step-057.wav",
+   "scene_audio": "audio/s08.mp3",
+   "duration_sec": 14.76,
+   "screen_katex": "x\\le 3\\ \\text{and}\\ x\\ge 1\\;\\iff\\;1\\le x\\le 3",
+   "animation": "The \"and\" case writes itself, and a number line slides in below with a segment growing from 1 to 3 and both caps snapping shut (intersection).",
+   "visible_blocks": [
+    "d0",
+    "nl1"
+   ],
+   "wav": "/downloads/speech-20261224-233623.wav",
+   "start_sec": 9.68
+  },
+  {
+   "index": 58,
+   "scene": "s08",
+   "scene_title": "§1.8 · Compound inequalities",
+   "section": "§1.8 · Compound inequalities",
+   "step_in_scene": 3,
+   "chip": "or = union",
+   "line": "or معناها اللي يحقق واحد منهم على الأقل، يعني الاتحاد. y أكبر من أو يساوي three، أو أكبر من أو يساوي five: اللي أكبر من five هو أصلاً أكبر من three، فالحل يبقى y أكبر من أو يساوي three.",
+   "audio": "audio/step-058.wav",
+   "scene_audio": "audio/s08.mp3",
+   "duration_sec": 17.28,
+   "screen_katex": "y\\ge 3\\ \\text{or}\\ y\\ge 5\\;\\iff\\;y\\ge 3",
+   "animation": "The \"or\" case replaces it; the segment becomes a single ray from 3 rightward, and the y≥5 ray shrinks into it (union swallows the smaller).",
+   "visible_blocks": [
+    "d0",
+    "d1"
+   ],
+   "wav": "/downloads/speech-20261224-233632.wav",
+   "start_sec": 24.44
+  },
+  {
+   "index": 59,
+   "scene": "s08",
+   "scene_title": "§1.8 · Compound inequalities",
+   "section": "§1.8 · Compound inequalities",
+   "step_in_scene": 4,
+   "chip": "worked · and",
+   "line": "مثال على and: x plus four أكبر من أو يساوي five، و two x plus five أصغر من أو يساوي three. أحل كل واحدة لوحدها: x أكبر من أو يساوي one، و x أصغر من أو يساوي minus one.",
+   "audio": "audio/step-059.wav",
+   "scene_audio": "audio/s08.mp3",
+   "duration_sec": 17.04,
+   "screen_katex": "x+4\\ge 5\\ \\text{and}\\ 2x+5\\le 3\\quad x\\ge 1\\ \\text{and}\\ x\\le -1\\;\\Longrightarrow\\;S.S.=\\varnothing",
+   "animation": "The worked \"and\" writes in two lines; the two solution rays are then drawn on the number line pointing away from each other.",
+   "visible_blocks": [
+    "d2",
+    "d3"
+   ],
+   "wav": "/downloads/speech-20261224-233641.wav",
+   "start_sec": 41.72
+  },
+  {
+   "index": 60,
+   "scene": "s08",
+   "scene_title": "§1.8 · Compound inequalities",
+   "section": "§1.8 · Compound inequalities",
+   "step_in_scene": 5,
+   "chip": "no solution · Φ",
+   "line": "مفيش رقم أكبر من واحد وفي نفس الوقت أصغر من minus واحد. فالحل مجموعة خالية، S.S. تساوي phi. وعلى الخط: سهم لليمين من one، وسهم لشمال من minus one، ومفيش تقاطع بينهم.",
+   "audio": "audio/step-060.wav",
+   "scene_audio": "audio/s08.mp3",
+   "duration_sec": 18.56,
+   "screen_katex": "x+4\\ge 5\\ \\text{and}\\ 2x+5\\le 3",
+   "animation": "The two rays pull apart with a gap between them and a Φ lands in the middle of that gap — the empty set is literally the space between them.",
+   "visible_blocks": [
+    "d2",
+    "d3",
+    "nl2"
+   ],
+   "wav": "/downloads/speech-20261224-233650.wav",
+   "start_sec": 58.76
+  },
+  {
+   "index": 61,
+   "scene": "s08",
+   "scene_title": "§1.8 · Compound inequalities",
+   "section": "§1.8 · Compound inequalities",
+   "step_in_scene": 6,
+   "chip": "worked · double inequality",
+   "line": "مثال تاني، وهو اللي بييجي في الامتحان كتير: seven أصغر من minus three x plus one، وأصغر من thirteen. أحلها ناحيتين مع بعض: أطرح one من كل حتة.",
+   "audio": "audio/step-061.wav",
+   "scene_audio": "audio/s08.mp3",
+   "duration_sec": 16.84,
+   "screen_katex": "7<-3x+1<13\\quad 6<-3x\\quad\\text{and}\\quad -3x<12",
+   "animation": "The double inequality writes itself; the −1 token then travels to all three parts at once (all three sections shift together).",
+   "visible_blocks": [
+    "d4",
+    "d5"
+   ],
+   "wav": "/downloads/speech-20261224-233659.wav",
+   "start_sec": 77.32
+  },
+  {
+   "index": 62,
+   "scene": "s08",
+   "scene_title": "§1.8 · Compound inequalities",
+   "section": "§1.8 · Compound inequalities",
+   "step_in_scene": 7,
+   "chip": "flip both sides",
+   "line": "يبقى six أصغر من minus three x، و minus three x أصغر من twelve. أقسم على minus three، والإشارتين يقلبوا: x أصغر من minus two، و x أكبر من minus four. يعني x محصور بين minus four و minus two، مفتوح من الناحيتين.",
+   "audio": "audio/step-062.wav",
+   "scene_audio": "audio/s08.mp3",
+   "duration_sec": 20.96,
+   "screen_katex": "-2>x\\quad\\text{and}\\quad x>-4\\;\\iff\\;-4<x<-2",
+   "animation": "The ÷(−3) step happens on all three parts simultaneously and both inequality signs flip (rotate 180°); the segment then grows between −4 and −2 with both ends open.",
+   "visible_blocks": [
+    "d6",
+    "nl3"
+   ],
+   "wav": "/downloads/speech-20261224-233709.wav",
+   "start_sec": 94.16
+  },
+  {
+   "index": 63,
+   "scene": "s09",
+   "scene_title": "§1.8 · Nonlinear inequalities",
+   "section": "§1.8 · Nonlinear inequalities",
+   "step_in_scene": 1,
+   "chip": "§1.8 · nonlinear",
+   "line": "بعد كده الـ nonlinear inequalities، ودي اللي فيها x squared. هنا مش بقسم على رقم وأخلص، هنا الإشارة بتتغير على حسب المكان على الخط.",
+   "audio": "audio/step-063.wav",
+   "scene_audio": "audio/s09.mp3",
+   "duration_sec": 10.4,
+   "screen_katex": "PQ>0\\iff (P>0,\\,Q>0)\\ \\text{or}\\ (P<0,\\,Q<0)",
+   "animation": "Caption \"nonlinear\" appears; an x² term floats in and settles, marking the difference from linear.",
+   "visible_blocks": [
+    "t0"
+   ],
+   "wav": "/downloads/speech-20261224-233717.wav",
+   "start_sec": 0.0
+  },
+  {
+   "index": 64,
+   "scene": "s09",
+   "scene_title": "§1.8 · Nonlinear inequalities",
+   "section": "§1.8 · Nonlinear inequalities",
+   "step_in_scene": 2,
+   "chip": "product positive",
+   "line": "الأساس: لو حاصل ضرب P Q أكبر من zero، يبقى الاتنين موجبين، أو الاتنين سالبين. موجب في موجب موجب، وسالب في سالب موجب.",
+   "audio": "audio/step-064.wav",
+   "scene_audio": "audio/s09.mp3",
+   "duration_sec": 11.2,
+   "screen_katex": "PQ>0\\iff (P>0,\\,Q>0)\\ \\text{or}\\ (P<0,\\,Q<0)",
+   "animation": "The product rule for PQ>0 appears with the two case-brackets drawing themselves, one above the other.",
+   "visible_blocks": [
+    "t0"
+   ],
+   "wav": "/downloads/speech-20261224-233725.wav",
+   "start_sec": 10.4
+  },
+  {
+   "index": 65,
+   "scene": "s09",
+   "scene_title": "§1.8 · Nonlinear inequalities",
+   "section": "§1.8 · Nonlinear inequalities",
+   "step_in_scene": 3,
+   "chip": "product negative",
+   "line": "ولو P Q أصغر من zero، يبقى واحد موجب والتاني سالب. دي الحالتين بس، مفيش تالتة.",
+   "audio": "audio/step-065.wav",
+   "scene_audio": "audio/s09.mp3",
+   "duration_sec": 8.16,
+   "screen_katex": "PQ<0\\iff (P>0,\\,Q<0)\\ \\text{or}\\ (P<0,\\,Q>0)",
+   "animation": "The PQ<0 rule replaces it, with the signs in the two cases visibly swapped (each sign rotates).",
+   "visible_blocks": [
+    "t0",
+    "t1"
+   ],
+   "wav": "/downloads/speech-20261224-233734.wav",
+   "start_sec": 21.6
+  },
+  {
+   "index": 66,
+   "scene": "s09",
+   "scene_title": "§1.8 · Nonlinear inequalities",
+   "section": "§1.8 · Nonlinear inequalities",
+   "step_in_scene": 4,
+   "chip": "factor first",
+   "line": "فلو قدرت أحلل، أستخدم ده. مثال: x squared plus x minus six أكبر من zero. بتحلل لـ x plus three في x minus two أكبر من zero.",
+   "audio": "audio/step-066.wav",
+   "scene_audio": "audio/s09.mp3",
+   "duration_sec": 17.56,
+   "screen_katex": "x^{2}+x-6>0\\iff (x+3)(x-2)>0",
+   "animation": "The worked quadratic appears; the factorization then happens on screen — the middle term splits into 3x−2x and the two brackets assemble around the pieces.",
+   "visible_blocks": [
+    "x1"
+   ],
+   "wav": "/downloads/speech-20261224-233743.wav",
+   "start_sec": 29.76
+  },
+  {
+   "index": 67,
+   "scene": "s09",
+   "scene_title": "§1.8 · Nonlinear inequalities",
+   "section": "§1.8 · Nonlinear inequalities",
+   "step_in_scene": 5,
+   "chip": "two cases",
+   "line": "يبقى عندي حالتين: يا إما الاتنين موجبين، x أكبر من minus three و x أكبر من two، يعني x أكبر من two. يا إما الاتنين سالبين، x أصغر من minus three و x أصغر من two، يعني x أصغر من minus three.",
+   "audio": "audio/step-067.wav",
+   "scene_audio": "audio/s09.mp3",
+   "duration_sec": 18.84,
+   "screen_katex": "x>2\\quad\\text{or}\\quad x<-3",
+   "animation": "The two cases branch out from the factored form as two columns, each resolving to a single inequality, then collapsing into the two answers.",
+   "visible_blocks": [
+    "x1",
+    "x2"
+   ],
+   "wav": "/downloads/speech-20261224-233753.wav",
+   "start_sec": 47.32
+  },
+  {
+   "index": 68,
+   "scene": "s09",
+   "scene_title": "§1.8 · Nonlinear inequalities",
+   "section": "§1.8 · Nonlinear inequalities",
+   "step_in_scene": 6,
+   "chip": "the solution set",
+   "line": "الحل: x أكبر من two، أو x أصغر من minus three. ولاحظ: minus three و two مش داخلين، لأن الإشارة أكبر من بس، من غير يساوي.",
+   "audio": "audio/step-068.wav",
+   "scene_audio": "audio/s09.mp3",
+   "duration_sec": 12.96,
+   "screen_katex": "S.S.=\\,]-\\infty,-3[\\;\\cup\\;]2,\\infty[",
+   "animation": "The answer line lands; the two boundary points are shown as hollow rings (not filled) because the inequality is strict.",
+   "visible_blocks": [
+    "x1",
+    "x2",
+    "x3"
+   ],
+   "wav": "/downloads/speech-20261224-233801.wav",
+   "start_sec": 66.16
+  },
+  {
+   "index": 69,
+   "scene": "s09",
+   "scene_title": "§1.8 · Nonlinear inequalities",
+   "section": "§1.8 · Nonlinear inequalities",
+   "step_in_scene": 7,
+   "chip": "the three-step method",
+   "line": "بس التحليل مش دايماً سهل. ففيه طريقة أسرع وأضمن، اسمها test values، وتلات خطوات: واحد، هات كل الأرقام اللي بتخلي المقدار صفر، وكل الأرقام اللي بتخليه غير معرّف. اتنين، حطهم على الخط. تلاتة، كل interval خد فيه رقم تجربة وعوّض، والإشارة اللي تطلع هي إشارة الـ interval كله.",
+   "audio": "audio/step-069.wav",
+   "scene_audio": "audio/s09.mp3",
+   "duration_sec": 27.0,
+   "screen_katex": "\\text{1 · where is it }0\\text{ or undefined}\\quad \\text{2 · plot those points}\\quad \\text{3 · test one value per interval}",
+   "animation": "The three-step method appears as three numbered boxes in sequence, each ticking in as its step is spoken.",
+   "visible_blocks": [
+    "m1"
+   ],
+   "wav": "/downloads/speech-20261224-233813.wav",
+   "start_sec": 79.12
+  },
+  {
+   "index": 70,
+   "scene": "s09",
+   "scene_title": "§1.8 · Nonlinear inequalities",
+   "section": "§1.8 · Nonlinear inequalities",
+   "step_in_scene": 8,
+   "chip": "worked · roots",
+   "line": "مثال: x squared minus three x minus forty أصغر من zero. تحلل لـ x plus five في x minus eight، يبقى الجذور minus five و eight. المقدار معرّف في كل حتة، فمفيش أرقام تانية.",
+   "audio": "audio/step-070.wav",
+   "scene_audio": "audio/s09.mp3",
+   "duration_sec": 22.96,
+   "screen_katex": "x^{2}-3x-40<0\\iff (x+5)(x-8)<0",
+   "animation": "The second worked example appears and factorizes to (x+5)(x−8), with the two roots dropping onto a fresh number line as hollow rings.",
+   "visible_blocks": [
+    "s1"
+   ],
+   "wav": "/downloads/speech-20261224-233823.wav",
+   "start_sec": 106.12
+  },
+  {
+   "index": 71,
+   "scene": "s09",
+   "scene_title": "§1.8 · Nonlinear inequalities",
+   "section": "§1.8 · Nonlinear inequalities",
+   "step_in_scene": 9,
+   "chip": "sign chart → ]-5,8[",
+   "line": "دلوقتي الأرقام على الخط: minus five و eight. جرّب minus six: سالب في سالب، موجب. جرّب zero: موجب في سالب، سالب. جرّب nine: موجب في موجب، موجب. يبقى الإشارة: موجب، سالب، موجب. وإحنا عايزين أصغر من zero، يعني الـ interval اللي في النص بس، مفتوح: من minus five لـ eight.",
+   "audio": "audio/step-071.wav",
+   "scene_audio": "audio/s09.mp3",
+   "duration_sec": 30.04,
+   "screen_katex": "S.S.=\\,]-5,8[",
+   "animation": "The sign chart builds: test values −6, 0, 9 flash in turn above their intervals, the +, −, + signs land one by one, and then the middle interval is highlighted and becomes the solution ]−5,8[.",
+   "visible_blocks": [
+    "sc",
+    "s2"
+   ],
+   "wav": "/downloads/speech-20261224-233835.wav",
+   "start_sec": 129.08
+  },
+  {
+   "index": 72,
+   "scene": "s10",
+   "scene_title": "§1.8 · Quadratic inequalities by graph",
+   "section": "§1.8 · Quadratic inequalities by graph",
+   "step_in_scene": 1,
+   "chip": "§1.8 · the parabola",
+   "line": "لو مش قادر أحلل، أعتمد على الرسم. الـ quadratic دايماً parabola، ولو a موجب بيفتح لفوق. وأول حاجة: أشوف هو بيقطع المحور فين.",
+   "audio": "audio/step-072.wav",
+   "scene_audio": "audio/s10.mp3",
+   "duration_sec": 11.2,
+   "screen_katex": "y=x^{2}-1,\\quad a>0\\ \\text{opens up}",
+   "animation": "A coordinate frame draws its axes; a parabola rises and opens upward, and the \"a>0\" note pins to it.",
+   "visible_blocks": [
+    "g0"
+   ],
+   "wav": "/downloads/speech-20261224-233843.wav",
+   "start_sec": 0.0
+  },
+  {
+   "index": 73,
+   "scene": "s10",
+   "scene_title": "§1.8 · Quadratic inequalities by graph",
+   "section": "§1.8 · Quadratic inequalities by graph",
+   "step_in_scene": 2,
+   "chip": "Δ > 0 · signs",
+   "line": "لو الـ discriminant أكبر من zero، القطع بيقطع المحور في نقطتين. والإشارة: موجب برّه الجذرين، وسالب بينهم. يعني القطع تحت المحور في النص.",
+   "audio": "audio/step-073.wav",
+   "scene_audio": "audio/s10.mp3",
+   "duration_sec": 11.72,
+   "screen_katex": "a>0:\\;\\text{positive outside the roots, negative between them}",
+   "animation": "The two roots appear on the axis and the sign pattern + − + writes itself above the curve, with the between-the-roots stretch shaded in red.",
+   "visible_blocks": [
+    "g0",
+    "c1"
+   ],
+   "wav": "/downloads/speech-20261224-233850.wav",
+   "start_sec": 11.2
+  },
+  {
+   "index": 74,
+   "scene": "s10",
+   "scene_title": "§1.8 · Quadratic inequalities by graph",
+   "section": "§1.8 · Quadratic inequalities by graph",
+   "step_in_scene": 3,
+   "chip": "Δ = 0 · touches",
+   "line": "لو الـ discriminant يساوي zero، القطع بيلمس المحور في نقطة واحدة، والمقدار موجب في كل حتة ما عدا النقطة دي بالظبط، هناك بيساوي zero.",
+   "audio": "audio/step-074.wav",
+   "scene_audio": "audio/s10.mp3",
+   "duration_sec": 11.88,
+   "screen_katex": "y=(x-1)^{2}",
+   "animation": "The curve slides down until it is tangent to the axis; the two roots merge into one and the sign pattern becomes + 0 +.",
+   "visible_blocks": [
+    "g1"
+   ],
+   "wav": "/downloads/speech-20261224-233858.wav",
+   "start_sec": 22.92
+  },
+  {
+   "index": 75,
+   "scene": "s10",
+   "scene_title": "§1.8 · Quadratic inequalities by graph",
+   "section": "§1.8 · Quadratic inequalities by graph",
+   "step_in_scene": 4,
+   "chip": "Δ < 0 · always positive",
+   "line": "ولو أصغر من zero، القطع كله فوق المحور، المقدار موجب دايماً، ومفيش حل حقيقي للمعادلة. وأي متباينة أصغر من zero في الحالة دي، حلها فاضي.",
+   "audio": "audio/step-075.wav",
+   "scene_audio": "audio/s10.mp3",
+   "duration_sec": 11.72,
+   "screen_katex": "y=x^{2}+1",
+   "animation": "The curve lifts clear of the axis; the sign pattern is all +, and the \"no real root\" note appears.",
+   "visible_blocks": [
+    "g2"
+   ],
+   "wav": "/downloads/speech-20261224-233907.wav",
+   "start_sec": 34.8
+  },
+  {
+   "index": 76,
+   "scene": "s10",
+   "scene_title": "§1.8 · Quadratic inequalities by graph",
+   "section": "§1.8 · Quadratic inequalities by graph",
+   "step_in_scene": 5,
+   "chip": "worked · 2x²+9x+4 ≥ 0",
+   "line": "مثال: two x squared plus nine x plus four أكبر من أو يساوي zero. a يساوي two، b يساوي nine، c يساوي four.",
+   "audio": "audio/step-076.wav",
+   "scene_audio": "audio/s10.mp3",
+   "duration_sec": 14.56,
+   "screen_katex": "2x^{2}+9x+4\\ge 0",
+   "animation": "The worked inequality 2x²+9x+4≥0 writes itself and the previous curve clears.",
+   "visible_blocks": [
+    "e1"
+   ],
+   "wav": "/downloads/speech-20261224-233915.wav",
+   "start_sec": 46.52
+  },
+  {
+   "index": 77,
+   "scene": "s10",
+   "scene_title": "§1.8 · Quadratic inequalities by graph",
+   "section": "§1.8 · Quadratic inequalities by graph",
+   "step_in_scene": 6,
+   "chip": "Δ = 49",
+   "line": "الـ discriminant: واحد وتمانين minus اثنين وتلاتين، يبقى forty nine. أكبر من zero، يبقى جذرين مختلفين.",
+   "audio": "audio/step-077.wav",
+   "scene_audio": "audio/s10.mp3",
+   "duration_sec": 12.8,
+   "screen_katex": "a=2,\\;b=9,\\;c=4:\\quad \\Delta=81-32=49>0",
+   "animation": "a, b, c are labelled on the line, then Δ computes on screen: 81−32 → 49, with 49 pulsing as \"greater than zero\".",
+   "visible_blocks": [
+    "e1",
+    "e2"
+   ],
+   "wav": "/downloads/speech-20261224-233924.wav",
+   "start_sec": 61.08
+  },
+  {
+   "index": 78,
+   "scene": "s10",
+   "scene_title": "§1.8 · Quadratic inequalities by graph",
+   "section": "§1.8 · Quadratic inequalities by graph",
+   "step_in_scene": 7,
+   "chip": "roots: −4 and −0.5",
+   "line": "الجذور: minus nine plus or minus seven على four. يعني minus half، و minus four. لاحظ إن الجذر الأصغر هو minus four.",
+   "audio": "audio/step-078.wav",
+   "scene_audio": "audio/s10.mp3",
+   "duration_sec": 13.36,
+   "screen_katex": "\\alpha,\\beta=\\frac{-9\\pm 7}{4}=-\\tfrac{1}{2},\\;-4",
+   "animation": "The two roots −4 and −0.5 drop onto the axis; the real parabola then draws through them, vertex below the axis.",
+   "visible_blocks": [
+    "e2",
+    "e3",
+    "g3"
+   ],
+   "wav": "/downloads/speech-20261224-233933.wav",
+   "start_sec": 73.88
+  },
+  {
+   "index": 79,
+   "scene": "s10",
+   "scene_title": "§1.8 · Quadratic inequalities by graph",
+   "section": "§1.8 · Quadratic inequalities by graph",
+   "step_in_scene": 8,
+   "chip": "outside the roots",
+   "line": "القطع بيفتح لفوق، وإحنا عايزين أكبر من أو يساوي zero، يعني برّه الجذرين ومعاهم الجذور نفسها: x أصغر من أو يساوي minus four، أو x أكبر من أو يساوي minus half. أو لو حبيت: R ناقص الـ interval المفتوح بين minus four و minus half.",
+   "audio": "audio/step-079.wav",
+   "scene_audio": "audio/s10.mp3",
+   "duration_sec": 23.0,
+   "screen_katex": "x\\le -4\\quad\\text{or}\\quad x\\ge -\\tfrac{1}{2}\\quad S.S.=\\mathbb{R}-\\,]-4,-\\tfrac{1}{2}[",
+   "animation": "The outside regions light up on the curve and the answer writes itself; the shaded middle (the rejected part) fades to grey.",
+   "visible_blocks": [
+    "e2",
+    "e4",
+    "e5"
+   ],
+   "wav": "/downloads/speech-20261224-233943.wav",
+   "start_sec": 87.24
+  },
+  {
+   "index": 80,
+   "scene": "s10",
+   "scene_title": "§1.8 · Quadratic inequalities by graph",
+   "section": "§1.8 · Quadratic inequalities by graph",
+   "step_in_scene": 9,
+   "chip": "same graph, other answer",
+   "line": "وخد بالك من الفرق: لو الإشارة كانت أصغر من أو يساوي، كان الحل بين الجذرين. نفس الرسم بالظبط، والإشارة هي اللي بتعكس الجواب. فمتحفظش، افهم الرسم.",
+   "audio": "audio/step-080.wav",
+   "scene_audio": "audio/s10.mp3",
+   "duration_sec": 11.68,
+   "screen_katex": "a=2,\\;b=9,\\;c=4:\\quad \\Delta=81-32=49>0",
+   "animation": "The same curve stays; the answer flips from outside to inside (a mirror wipe across the vertex) to show that ≤ would give the middle.",
+   "visible_blocks": [
+    "e2",
+    "e4",
+    "e5"
+   ],
+   "wav": "/downloads/speech-20261224-233951.wav",
+   "start_sec": 110.24
+  },
+  {
+   "index": 81,
+   "scene": "s11",
+   "scene_title": "§1.8 · Absolute value and distance",
+   "section": "§1.8 · Absolute value and distance",
+   "step_in_scene": 1,
+   "chip": "§1.8 · absolute value",
+   "line": "آخر جزء في الفصل: الـ absolute value. الـ absolute value لأي رقم هي المسافة بينه وبين الصفر، والمسافة دايماً موجبة أو صفر. عشان كده مفيش absolute value سالب.",
+   "audio": "audio/step-081.wav",
+   "scene_audio": "audio/s11.mp3",
+   "duration_sec": 12.6,
+   "screen_katex": "|2|=2,\\qquad |0|=0,\\qquad |-1.375|=1.375",
+   "animation": "The words \"absolute value = distance\" land, with a distance arrow drawn from 0 to a point.",
+   "visible_blocks": [
+    "d0"
+   ],
+   "wav": "/downloads/speech-20261224-233959.wav",
+   "start_sec": 0.0
+  },
+  {
+   "index": 82,
+   "scene": "s11",
+   "scene_title": "§1.8 · Absolute value and distance",
+   "section": "§1.8 · Absolute value and distance",
+   "step_in_scene": 2,
+   "chip": "values",
+   "line": "زي ما بتشوف: two بtwo، صفر بصفر، و minus one point three seven five ب one point three seven five. الموجب زي ما هو، والسالب بنشيل إشارته.",
+   "audio": "audio/step-082.wav",
+   "scene_audio": "audio/s11.mp3",
+   "duration_sec": 14.12,
+   "screen_katex": "|2|=2,\\qquad |0|=0,\\qquad |-1.375|=1.375",
+   "animation": "The three numeric values write themselves; each one is shown as a distance arrow on a mini number line under it.",
+   "visible_blocks": [
+    "d0"
+   ],
+   "wav": "/downloads/speech-20261224-234007.wav",
+   "start_sec": 12.6
+  },
+  {
+   "index": 83,
+   "scene": "s11",
+   "scene_title": "§1.8 · Absolute value and distance",
+   "section": "§1.8 · Absolute value and distance",
+   "step_in_scene": 3,
+   "chip": "definition",
+   "line": "التعريف الرسمي: لو u موجب أو صفر، الـ absolute value زي ما هو. لو u سالب، بنضرب في minus one. يعني بنقلبه موجب.",
+   "audio": "audio/step-083.wav",
+   "scene_audio": "audio/s11.mp3",
+   "duration_sec": 11.8,
+   "screen_katex": "|u|=\\begin{cases}\\phantom{-}u & u\\ge 0\\\\[2pt] -u & u<0\\end{cases}",
+   "animation": "The piecewise definition draws its brace, and the two cases slide in, one above the other.",
+   "visible_blocks": [
+    "d1"
+   ],
+   "wav": "/downloads/speech-20261224-234015.wav",
+   "start_sec": 26.72
+  },
+  {
+   "index": 84,
+   "scene": "s11",
+   "scene_title": "§1.8 · Absolute value and distance",
+   "section": "§1.8 · Absolute value and distance",
+   "step_in_scene": 4,
+   "chip": "two cases inside",
+   "line": "ومهم جداً: الـ absolute value مش معناها إن كل حاجة بقت رقم موجب. two x minus three فيها x، فقيمتها بتتغير على حسب x. فبتفتح حالتين على حسب إشارة اللي جوه.",
+   "audio": "audio/step-084.wav",
+   "scene_audio": "audio/s11.mp3",
+   "duration_sec": 13.28,
+   "screen_katex": "|2x-3|=\\begin{cases}\\phantom{-}2x-3 & x\\ge \\tfrac{3}{2}\\\\[2pt] -2x+3 & x<\\tfrac{3}{2}\\end{cases}",
+   "animation": "The expression |2x−3| appears; a vertical divider drops at x=3/2, splitting the board into a positive zone and a negative zone.",
+   "visible_blocks": [
+    "d2"
+   ],
+   "wav": "/downloads/speech-20261224-234024.wav",
+   "start_sec": 38.52
+  },
+  {
+   "index": 85,
+   "scene": "s11",
+   "scene_title": "§1.8 · Absolute value and distance",
+   "section": "§1.8 · Absolute value and distance",
+   "step_in_scene": 5,
+   "chip": "the two forms",
+   "line": "لو x أكبر من أو يساوي three over two، اللي جوه موجب، فبتساوي two x minus three. ولو x أصغر منها، اللي جوه سالب، فبتساوي minus two x plus three.",
+   "audio": "audio/step-085.wav",
+   "scene_audio": "audio/s11.mp3",
+   "duration_sec": 15.96,
+   "screen_katex": "|2x-3|=\\begin{cases}\\phantom{-}2x-3 & x\\ge \\tfrac{3}{2}\\\\[2pt] -2x+3 & x<\\tfrac{3}{2}\\end{cases}",
+   "animation": "Each zone resolves to its own form of the expression — the sign in front of the second one rotates into a minus as it is said.",
+   "visible_blocks": [
+    "d2"
+   ],
+   "wav": "/downloads/speech-20261224-234033.wav",
+   "start_sec": 51.8
+  },
+  {
+   "index": 86,
+   "scene": "s11",
+   "scene_title": "§1.8 · Absolute value and distance",
+   "section": "§1.8 · Absolute value and distance",
+   "step_in_scene": 6,
+   "chip": "distance",
+   "line": "والتفسير التاني، وهو اللي بيفك المسائل: الـ absolute value of a minus b هي المسافة بين a و b على الخط. و absolute value of x هي المسافة من x للصفر.",
+   "audio": "audio/step-086.wav",
+   "scene_audio": "audio/s11.mp3",
+   "duration_sec": 13.16,
+   "screen_katex": "|a-b|=\\text{distance between }a\\text{ and }b",
+   "animation": "The V-shaped graph of y=|x| draws itself branch by branch from the vertex, with the distance interpretation annotated.",
+   "visible_blocks": [
+    "d3",
+    "v0"
+   ],
+   "wav": "/downloads/speech-20261224-234041.wav",
+   "start_sec": 67.76
+  },
+  {
+   "index": 87,
+   "scene": "s11",
+   "scene_title": "§1.8 · Absolute value and distance",
+   "section": "§1.8 · Absolute value and distance",
+   "step_in_scene": 7,
+   "chip": "|x| = 3",
+   "line": "يبقى absolute value of x يساوي three معناها: الأرقام اللي بعدها عن الصفر بthree. وفيه اتنين: three، و minus three.",
+   "audio": "audio/step-087.wav",
+   "scene_audio": "audio/s11.mp3",
+   "duration_sec": 10.16,
+   "screen_katex": "|x|=3\\iff x=3\\ \\text{or}\\ x=-3",
+   "animation": "|x|=3 appears; two markers land on the axis at ±3, equidistant from 0.",
+   "visible_blocks": [
+    "d3",
+    "d4"
+   ],
+   "wav": "/downloads/speech-20261224-234048.wav",
+   "start_sec": 80.92
+  },
+  {
+   "index": 88,
+   "scene": "s11",
+   "scene_title": "§1.8 · Absolute value and distance",
+   "section": "§1.8 · Absolute value and distance",
+   "step_in_scene": 8,
+   "chip": "worked · |2x−3|=1",
+   "line": "مثال: absolute value of two x minus three يساوي one. يبقى يا إما two x minus three يساوي one، يا إما يساوي minus one. الحل: x يساوي two، أو x يساوي one.",
+   "audio": "audio/step-088.wav",
+   "scene_audio": "audio/s11.mp3",
+   "duration_sec": 16.76,
+   "screen_katex": "|2x-3|=1\\iff 2x-3=1\\ \\text{or}\\ 2x-3=-1\\quad x=2\\quad\\text{or}\\quad x=1",
+   "animation": "|2x−3|=1 splits on screen into the two cases (the equation forks), then each case resolves to its own root.",
+   "visible_blocks": [
+    "d5",
+    "d6"
+   ],
+   "wav": "/downloads/speech-20261224-234057.wav",
+   "start_sec": 91.08
+  },
+  {
+   "index": 89,
+   "scene": "s11",
+   "scene_title": "§1.8 · Absolute value and distance",
+   "section": "§1.8 · Absolute value and distance",
+   "step_in_scene": 9,
+   "chip": "worked · |x−2|=3",
+   "line": "ومثال: absolute value of x minus two يساوي three. يا إما x minus two يساوي three، يبقى x خمسة. يا إما يساوي minus three، يبقى x minus one.",
+   "audio": "audio/step-089.wav",
+   "scene_audio": "audio/s11.mp3",
+   "duration_sec": 14.4,
+   "screen_katex": "|x-2|=3\\iff x-2=3\\ \\text{or}\\ x-2=-3\\iff x=5\\ \\text{or}\\ x=-1",
+   "animation": "The second example forks the same way; the two roots land on the board.",
+   "visible_blocks": [
+    "d7"
+   ],
+   "wav": "/downloads/speech-20261224-234106.wav",
+   "start_sec": 107.84
+  },
+  {
+   "index": 90,
+   "scene": "s11",
+   "scene_title": "§1.8 · Absolute value and distance",
+   "section": "§1.8 · Absolute value and distance",
+   "step_in_scene": 10,
+   "chip": "worked · isolate first",
+   "line": "وآخر مثال، وفيه خطوة زيادة: minus three في absolute value of x minus one، plus two، يساوي minus ten. أعزل الـ absolute value الأول: minus three في الـ absolute value تساوي minus twelve، يبقى الـ absolute value تساوي four. وبعدين أفتح الحالتين: x يساوي five، أو x يساوي minus three.",
+   "audio": "audio/step-090.wav",
+   "scene_audio": "audio/s11.mp3",
+   "duration_sec": 26.56,
+   "screen_katex": "-3|x-1|+2=-10\\iff -3|x-1|=-12\\iff |x-1|=4\\quad x=5\\quad\\text{or}\\quad x=-3",
+   "animation": "The nested equation unwraps in two beats: first the −3 and +2 are stripped away to leave |x−1|=4, then the fork produces x=5 and x=−3.",
+   "visible_blocks": [
+    "d8",
+    "d9"
+   ],
+   "wav": "/downloads/speech-20261224-234117.wav",
+   "start_sec": 122.24
+  },
+  {
+   "index": 91,
+   "scene": "s12",
+   "scene_title": "§1.9 · Absolute value inequalities",
+   "section": "§1.9 · Absolute value inequalities",
+   "step_in_scene": 1,
+   "chip": "§1.9 · two rules",
+   "line": "وآخر section: الـ absolute value inequalities. وفيه قاعدتين بس، ولو فهمتهم مش هتغلط تاني.",
+   "audio": "audio/step-091.wav",
+   "scene_audio": "audio/s12.mp3",
+   "duration_sec": 7.48,
+   "screen_katex": "|u|\\le a\\iff -a\\le u\\le a",
+   "animation": "Two empty rules frames sit on the board, waiting to be filled.",
+   "visible_blocks": [
+    "b1"
+   ],
+   "wav": "/downloads/speech-20261224-234125.wav",
+   "start_sec": 0.0
+  },
+  {
+   "index": 92,
+   "scene": "s12",
+   "scene_title": "§1.9 · Absolute value inequalities",
+   "section": "§1.9 · Absolute value inequalities",
+   "step_in_scene": 2,
+   "chip": "|u| ≤ a · between",
+   "line": "القاعدة الأولى: absolute value of u أصغر من أو يساوي a، معناها إن المسافة أقل من a، يعني u محصور بين minus a و a. في النص، بينهم. وبنكتبها متباينة مزدوجة.",
+   "audio": "audio/step-092.wav",
+   "scene_audio": "audio/s12.mp3",
+   "duration_sec": 17.2,
+   "screen_katex": "|u|\\le a\\iff -a\\le u\\le a",
+   "animation": "Rule one fills in; a number line slides in below with a closed segment from −a to a, and the region between is shaded — \"between\".",
+   "visible_blocks": [
+    "nl1"
+   ],
+   "wav": "/downloads/speech-20261224-234135.wav",
+   "start_sec": 7.48
+  },
+  {
+   "index": 93,
+   "scene": "s12",
+   "scene_title": "§1.9 · Absolute value inequalities",
+   "section": "§1.9 · Absolute value inequalities",
+   "step_in_scene": 3,
+   "chip": "|u| ≥ a · outside",
+   "line": "والقاعدة التانية: absolute value of u أكبر من أو يساوي a، معناها إن المسافة أكبر من a، يعني u بعيد عن الصفر: يا إما أكبر من أو يساوي a، يا إما أصغر من أو يساوي minus a. برّه، في الناحيتين.",
+   "audio": "audio/step-093.wav",
+   "scene_audio": "audio/s12.mp3",
+   "duration_sec": 18.8,
+   "screen_katex": "|u|\\ge a\\iff u\\le -a\\ \\text{or}\\ u\\ge a",
+   "animation": "Rule two fills in; the segment becomes two rays pointing outward, the middle greys out — \"outside\".",
+   "visible_blocks": [
+    "b2",
+    "nl2"
+   ],
+   "wav": "/downloads/speech-20261224-234144.wav",
+   "start_sec": 24.68
+  },
+  {
+   "index": 94,
+   "scene": "s12",
+   "scene_title": "§1.9 · Absolute value inequalities",
+   "section": "§1.9 · Absolute value inequalities",
+   "step_in_scene": 4,
+   "chip": "worked · |3x−1| ≤ 5",
+   "line": "مثال على الأولى: absolute value of three x minus one أصغر من أو يساوي five. أشيل الـ absolute value: minus five أصغر من أو يساوي three x minus one، وأصغر من أو يساوي five.",
+   "audio": "audio/step-094.wav",
+   "scene_audio": "audio/s12.mp3",
+   "duration_sec": 17.88,
+   "screen_katex": "|3x-1|\\le 5\\iff -5\\le 3x-1\\le 5",
+   "animation": "The worked example writes itself and the ≤ becomes a double inequality spanning all three parts.",
+   "visible_blocks": [
+    "e1"
+   ],
+   "wav": "/downloads/speech-20261224-234153.wav",
+   "start_sec": 43.48
+  },
+  {
+   "index": 95,
+   "scene": "s12",
+   "scene_title": "§1.9 · Absolute value inequalities",
+   "section": "§1.9 · Absolute value inequalities",
+   "step_in_scene": 5,
+   "chip": "S.S. = [−4/3, 2]",
+   "line": "أضيف one لكل حتة: minus four أصغر من أو يساوي three x، وأصغر من أو يساوي six. أقسم على three: minus four over three أصغر من أو يساوي x، وأصغر من أو يساوي two. والـ S.S. من minus four over three لـ two، مقفول من الناحيتين.",
+   "audio": "audio/step-095.wav",
+   "scene_audio": "audio/s12.mp3",
+   "duration_sec": 20.88,
+   "screen_katex": "-4\\le 3x\\le 6\\iff -\\tfrac{4}{3}\\le x\\le 2\\quad S.S.=\\left[-\\tfrac{4}{3},\\,2\\right]",
+   "animation": "The same operations are applied to all three parts at once (+1, then ÷3), the bounds move inward on the number line, and the final interval lands with both caps shut.",
+   "visible_blocks": [
+    "e2",
+    "e3",
+    "nl3"
+   ],
+   "wav": "/downloads/speech-20261224-234203.wav",
+   "start_sec": 61.36
+  },
+  {
+   "index": 96,
+   "scene": "s12",
+   "scene_title": "§1.9 · Absolute value inequalities",
+   "section": "§1.9 · Absolute value inequalities",
+   "step_in_scene": 6,
+   "chip": "worked · |3x−1| > 5",
+   "line": "ونفس المسألة، بس الإشارة أكبر من: absolute value of three x minus one أكبر من five. هنا مش بين، هنا برّه: يا إما three x minus one أصغر من minus five، يا إما أكبر من five.",
+   "audio": "audio/step-096.wav",
+   "scene_audio": "audio/s12.mp3",
+   "duration_sec": 15.84,
+   "screen_katex": "|3x-1|>5\\iff 3x-1<-5\\ \\text{or}\\ 3x-1>5",
+   "animation": "The strict version replaces it; the single double inequality splits into two separate inequalities with an \"or\" between them.",
+   "visible_blocks": [
+    "e4"
+   ],
+   "wav": "/downloads/speech-20261224-234212.wav",
+   "start_sec": 82.24
+  },
+  {
+   "index": 97,
+   "scene": "s12",
+   "scene_title": "§1.9 · Absolute value inequalities",
+   "section": "§1.9 · Absolute value inequalities",
+   "step_in_scene": 7,
+   "chip": "outside · R − [−4/3, 2]",
+   "line": "يبقى three x أصغر من minus four، أو أكبر من six. يعني x أصغر من minus four over three، أو x أكبر من two. والـ S.S. من minus infinity لـ minus four over three، اتحاد من two لـ infinity. أو باختصار: R ناقص الـ interval المقفول بينهم.",
+   "audio": "audio/step-097.wav",
+   "scene_audio": "audio/s12.mp3",
+   "duration_sec": 20.08,
+   "screen_katex": "x<-\\tfrac{4}{3}\\quad\\text{or}\\quad x>2\\quad S.S.=\\,]-\\infty,-\\tfrac{4}{3}[\\;\\cup\\;]2,\\infty[\\;=\\;\\mathbb{R}-\\left[-\\tfrac{4}{3},2\\right]",
+   "animation": "The two rays sweep outward, the closed interval in the middle greys out and is removed, and S.S. = R − [−4/3, 2] lands with the union symbol drawing itself.",
+   "visible_blocks": [
+    "e5",
+    "e6",
+    "nl4"
+   ],
+   "wav": "/downloads/speech-20261224-234222.wav",
+   "start_sec": 98.08
+  }
+ ],
+ "scenes": [
+  {
+   "id": "s01",
+   "title": "§1.1 · Real numbers",
+   "title_ar": "الأعداد الحقيقية",
+   "audio": "audio/s01.mp3",
+   "steps": 7
+  },
+  {
+   "id": "s02",
+   "title": "§1.2–1.3 · The real line and intervals",
+   "title_ar": "خط الأعداد والـ intervals",
+   "audio": "audio/s02.mp3",
+   "steps": 8
+  },
+  {
+   "id": "s03",
+   "title": "§1.4 · Exponents",
+   "title_ar": "قواعد الأسس",
+   "audio": "audio/s03.mp3",
+   "steps": 6
+  },
+  {
+   "id": "s04",
+   "title": "§1.5 · Algebraic identities",
+   "title_ar": "المتطابقات الجبرية",
+   "audio": "audio/s04.mp3",
+   "steps": 7
+  },
+  {
+   "id": "s05",
+   "title": "§1.6 · Linear equations",
+   "title_ar": "المعادلات الخطية",
+   "audio": "audio/s05.mp3",
+   "steps": 7
+  },
+  {
+   "id": "s06",
+   "title": "§1.7 · Quadratic equations",
+   "title_ar": "المعادلات التربيعية",
+   "audio": "audio/s06.mp3",
+   "steps": 11
+  },
+  {
+   "id": "s07",
+   "title": "§1.8 · Inequalities",
+   "title_ar": "المتباينات",
+   "audio": "audio/s07.mp3",
+   "steps": 9
+  },
+  {
+   "id": "s08",
+   "title": "§1.8 · Compound inequalities",
+   "title_ar": "المتباينات المركبة",
+   "audio": "audio/s08.mp3",
+   "steps": 7
+  },
+  {
+   "id": "s09",
+   "title": "§1.8 · Nonlinear inequalities",
+   "title_ar": "المتباينات غير الخطية",
+   "audio": "audio/s09.mp3",
+   "steps": 9
+  },
+  {
+   "id": "s10",
+   "title": "§1.8 · Quadratic inequalities by graph",
+   "title_ar": "المتباينات التربيعية بالرسم",
+   "audio": "audio/s10.mp3",
+   "steps": 9
+  },
+  {
+   "id": "s11",
+   "title": "§1.8 · Absolute value and distance",
+   "title_ar": "القيمة المطلقة",
+   "audio": "audio/s11.mp3",
+   "steps": 10
+  },
+  {
+   "id": "s12",
+   "title": "§1.9 · Absolute value inequalities",
+   "title_ar": "متباينات القيمة المطلقة",
+   "audio": "audio/s12.mp3",
+   "steps": 7
+  }
+ ],
+ "step_count": 97,
+ "word_count": 2783,
+ "estimated_runtime_sec": 1325,
+ "total_runtime_sec": 1433.0,
+ "scenes_out": [
+  {
+   "scene": "s01",
+   "steps": 7,
+   "audio": "audio/s01.mp3",
+   "duration_sec": 107.44
+  },
+  {
+   "scene": "s02",
+   "steps": 8,
+   "audio": "audio/s02.mp3",
+   "duration_sec": 106.84
+  },
+  {
+   "scene": "s03",
+   "steps": 6,
+   "audio": "audio/s03.mp3",
+   "duration_sec": 85.8
+  },
+  {
+   "scene": "s04",
+   "steps": 7,
+   "audio": "audio/s04.mp3",
+   "duration_sec": 104.24
+  },
+  {
+   "scene": "s05",
+   "steps": 7,
+   "audio": "audio/s05.mp3",
+   "duration_sec": 89.24
+  },
+  {
+   "scene": "s06",
+   "steps": 11,
+   "audio": "audio/s06.mp3",
+   "duration_sec": 154.92
+  },
+  {
+   "scene": "s07",
+   "steps": 9,
+   "audio": "audio/s07.mp3",
+   "duration_sec": 121.4
+  },
+  {
+   "scene": "s08",
+   "steps": 7,
+   "audio": "audio/s08.mp3",
+   "duration_sec": 115.12
+  },
+  {
+   "scene": "s09",
+   "steps": 9,
+   "audio": "audio/s09.mp3",
+   "duration_sec": 159.12
+  },
+  {
+   "scene": "s10",
+   "steps": 9,
+   "audio": "audio/s10.mp3",
+   "duration_sec": 121.92
+  },
+  {
+   "scene": "s11",
+   "steps": 10,
+   "audio": "audio/s11.mp3",
+   "duration_sec": 148.8
+  },
+  {
+   "scene": "s12",
+   "steps": 7,
+   "audio": "audio/s12.mp3",
+   "duration_sec": 118.16
+  }
+ ]
+}
