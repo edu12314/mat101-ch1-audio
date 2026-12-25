@@ -1,0 +1,2560 @@
+{
+ "count": 50,
+ "total_runtime_sec": 1542.48,
+ "problems": [
+  {
+   "index": 1,
+   "topic": "Integer exponents",
+   "question": "Evaluate: $-6^{2}+4\\cdot 3^{2}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "0"
+    },
+    {
+     "key": "b",
+     "katex": "72"
+    },
+    {
+     "key": "c",
+     "katex": "-72"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "The sign sits outside the power: $-6^{2}=-36$, not $+36$.",
+   "audio": "audio/problem-01.mp3",
+   "duration_sec": 32.24,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 8.96,
+     "katex": "-6^{2}+4\\cdot 3^{2}",
+     "line": "أول حاجة نقرا الـ expression بالترتيب: فيه minus قبل الستة، وفيه 4 مضروبة في 3 تربيع. مش أي حاجة نرفعها square."
+    },
+    {
+     "start": 8.96,
+     "dur": 9.24,
+     "katex": "-6^{2}=-(6^{2})=-36",
+     "line": "خد بالك: الـ minus هنا بره الـ square، يعني -(6²)، يعني minus 36، مش زائد 36. ده أشهر trap في السؤال ده."
+    },
+    {
+     "start": 18.2,
+     "dur": 7.44,
+     "katex": "4\\cdot 3^{2}=4\\cdot 9=36",
+     "line": "والـ 4 في 3 تربيع: الـ square الأول للـ 3، يعني 9، وبعدين نضرب في 4، يعني 36."
+    },
+    {
+     "start": 25.64,
+     "dur": 6.6,
+     "katex": "-36+36=0",
+     "line": "نجمع: minus 36 زائد 36 يساوي صفر. يعني (a)."
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "topic": "Integer exponents",
+   "question": "Evaluate: $\\dfrac{4^{0}\\cdot 2^{-2}}{3^{-1}\\cdot 4^{-2}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "3"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{1}{12}"
+    },
+    {
+     "key": "c",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "d",
+     "katex": "12"
+    }
+   ],
+   "correct": "d",
+   "trap": "$4^{-2}$ is $\\\\frac{1}{16}$, not $-16$.",
+   "audio": "audio/problem-02.mp3",
+   "duration_sec": 30.56,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 8.32,
+     "katex": "\\dfrac{4^{0}\\cdot 2^{-2}}{3^{-1}\\cdot 4^{-2}}",
+     "line": "الـ expression ده كله ضرب وقسمة، مفيش قاعدة واحدة تختصره. أحسن route: كل عامل يتحول لعدد عادي، وبعدين نقسم."
+    },
+    {
+     "start": 8.32,
+     "dur": 6.32,
+     "katex": "4^{0}\\cdot 2^{-2}=1\\cdot\\dfrac{1}{4}=\\dfrac{1}{4}",
+     "line": "4 أس 0 بواحد، و2 أس minus 2 بواحد على 4. الـ numerator بقى ربع."
+    },
+    {
+     "start": 14.64,
+     "dur": 9.12,
+     "katex": "3^{-1}\\cdot 4^{-2}=\\dfrac{1}{3}\\cdot\\dfrac{1}{16}=\\dfrac{1}{48}",
+     "line": "الـ denominator: 3 أس minus 1 بواحد على 3، و4 أس minus 2 بواحد على 16، يعني واحد على 48."
+    },
+    {
+     "start": 23.76,
+     "dur": 6.8,
+     "katex": "\\dfrac{1/4}{1/48}=\\dfrac{1}{4}\\cdot 48=12",
+     "line": "قسمة كسر على كسر: نضرب في المقلوب. ربع في 48 بيدي 12. يعني (d)."
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "topic": "Integer exponents",
+   "question": "Evaluate: $2^{-1}+4^{-1}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "6"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{3}{4}"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{1}{6}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "The tempting wrong answer is $\\\\frac{1}{6}$: adding the bases. $2^{-1}+4^{-1}\\\\neq(2+4)^{-1}$.",
+   "audio": "audio/problem-03.mp3",
+   "duration_sec": 18.96,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 6.96,
+     "katex": "2^{-1}+4^{-1}",
+     "line": "جمع كسرين، مفيش shortcut. الـ negative exponent بيقول لنا نقلب، مش نطرح."
+    },
+    {
+     "start": 6.96,
+     "dur": 5.84,
+     "katex": "=\\dfrac{1}{2}+\\dfrac{1}{4}",
+     "line": "اتنين أس minus 1 = نصف، وأربعة أس minus 1 = ربع."
+    },
+    {
+     "start": 12.8,
+     "dur": 6.16,
+     "katex": "=\\dfrac{2}{4}+\\dfrac{1}{4}=\\dfrac{3}{4}",
+     "line": "توحيد المقامات: اتنين على أربعة زائد واحد على أربعة = تلاتة على أربعة. يعني (b)."
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "topic": "Integer exponents",
+   "question": "Simplify, leaving only positive exponents: $\\left(2w^{4}v^{-5}\\right)^{-2}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{v^{10}}{4w^{8}}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{4v^{10}}{w^{8}}"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{v^{10}w^{8}}{4}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "$(2w^{4})^{-2}$ gives $2^{-2}w^{-8}$: the 2 is inside the bracket and takes the power too.",
+   "audio": "audio/problem-04.mp3",
+   "duration_sec": 27.0,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 8.6,
+     "katex": "\\left(2w^{4}v^{-5}\\right)^{-2}",
+     "line": "الـ bracket كله مرفوع لأس سالب. أول ما تشوف كده، اعرف إن الـ route هو توزيع الـ exponent على كل factor جوه قبل أي حاجة."
+    },
+    {
+     "start": 8.6,
+     "dur": 10.72,
+     "katex": "=2^{-2}w^{-8}v^{10}",
+     "line": "قوة فوق قوة معناها ضرب الأسس: w أس 4 في minus 2 بيدي minus 8، وv أس minus 5 في minus 2 بيدي 10."
+    },
+    {
+     "start": 19.32,
+     "dur": 6.36,
+     "katex": "=\\dfrac{v^{10}}{4w^{8}}",
+     "line": "اتنين أس minus 2 = ربع، والـ w عليها أس سالب فتنزل تحت المقام."
+    },
+    {
+     "start": 25.68,
+     "dur": 1.32,
+     "katex": "=\\dfrac{v^{10}}{4w^{8}}",
+     "line": "وصلنا لـ (a)."
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "topic": "Integer exponents",
+   "question": "Simplify, leaving only positive exponents: $\\dfrac{2x^{4}y^{-1}}{x^{-6}y^{3}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{2x^{2}}{y^{4}}"
+    },
+    {
+     "key": "b",
+     "katex": "2x^{10}y^{4}"
+    },
+    {
+     "key": "c",
+     "katex": "2x^{-2}y^{-4}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "d",
+   "trap": "$4-(-6)=10$, not $-2$. And the answer is not printed, so (d) is real.",
+   "audio": "audio/problem-05.mp3",
+   "duration_sec": 28.8,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 5.88,
+     "katex": "\\dfrac{2x^{4}y^{-1}}{x^{-6}y^{3}}",
+     "line": "قسمة على نفس الأساس: نطرح الأسس. والـ 2 ثابت مالوش علاقة، نسيبه بره."
+    },
+    {
+     "start": 5.88,
+     "dur": 7.08,
+     "katex": "x^{4-(-6)}=x^{10}",
+     "line": "للـ x: 4 ناقص minus 6، يعني 4 زائد 6 = 10. ده اللي بيغلط فيه الناس."
+    },
+    {
+     "start": 12.96,
+     "dur": 6.04,
+     "katex": "y^{-1-3}=y^{-4}=\\dfrac{1}{y^{4}}",
+     "line": "للـ y: minus 1 ناقص 3 = minus 4، فتنزل تحت المقام."
+    },
+    {
+     "start": 19.0,
+     "dur": 9.8,
+     "katex": "=\\dfrac{2x^{10}}{y^{4}}",
+     "line": "النتيجة 2x أس 10 على y أس 4، وهي مش موجودة في (a) ولا (b) ولا (c)، يعني (d) None of these."
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "topic": "Integer exponents",
+   "question": "Simplify, leaving only positive exponents: $\\dfrac{m^{-2}n^{-10}}{m^{-7}n^{-3}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "m^{5}n^{7}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{m^{5}}{n^{7}}"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{n^{7}}{m^{5}}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "$-10-(-3)=-7$, not $-13$.",
+   "audio": "audio/problem-06.mp3",
+   "duration_sec": 27.88,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.56,
+     "katex": "\\dfrac{m^{-2}n^{-10}}{m^{-7}n^{-3}}",
+     "line": "نفس الـ pattern اللي قبله بالظبط: قسمة، فنطرح. الفرق إن الاتنين سالبين، فالطرح محتاج تركيز."
+    },
+    {
+     "start": 7.56,
+     "dur": 9.2,
+     "katex": "m^{-2-(-7)}=m^{5}",
+     "line": "m: minus 2 ناقص minus 7 = minus 2 زائد 7 = 5."
+    },
+    {
+     "start": 16.76,
+     "dur": 6.2,
+     "katex": "n^{-10-(-3)}=n^{-7}",
+     "line": "n: minus 10 ناقص minus 3 = minus 7، يعني تحت المقام."
+    },
+    {
+     "start": 22.96,
+     "dur": 4.92,
+     "katex": "=\\dfrac{m^{5}}{n^{7}}",
+     "line": "يبقى m أس 5 على n أس 7، يعني (b)."
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "topic": "Integer exponents",
+   "question": "Simplify, leaving only positive exponents: $\\dfrac{\\left(2p^{2}\\right)^{-3}q^{4}}{(6q)^{-1}p^{-7}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{4pq^{5}}{3}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{3p}{4q^{5}}"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{3pq^{5}}{4}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "$(6q)^{-1}$ is $\\\\frac{1}{6q}$, not $\\\\frac{6}{q}$.",
+   "audio": "audio/problem-07.mp3",
+   "duration_sec": 65.72,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.84,
+     "katex": "\\dfrac{\\left(2p^{2}\\right)^{-3}q^{4}}{(6q)^{-1}p^{-7}}",
+     "line": "فيه brackets على الاتنين وفيه كسر. الـ route: نفك الـ brackets كل واحد لوحده، وبعدين نستخدم قانون القسمة."
+    },
+    {
+     "start": 7.84,
+     "dur": 13.72,
+     "katex": "\\left(2p^{2}\\right)^{-3}=2^{-3}p^{-6}=\\dfrac{p^{-6}}{8}",
+     "line": "(2p²)⁻³ = 2⁻³ p⁻⁶ = p⁻⁶ على 8. الـ 2 جوه الـ bracket، فتاخد الأس معاها."
+    },
+    {
+     "start": 21.56,
+     "dur": 15.92,
+     "katex": "(6q)^{-1}p^{-7}=\\dfrac{1}{6q\\,p^{7}}",
+     "line": "الـ denominator: (6q)⁻¹ = واحد على 6q، وp⁻⁷ = واحد على p⁷، يعني واحد على 6q p⁷."
+    },
+    {
+     "start": 37.48,
+     "dur": 20.36,
+     "katex": "\\dfrac{p^{-6}}{8}\\cdot 6q\\,p^{7}=\\dfrac{6}{8}\\,p\\,q^{5}",
+     "line": "نقسم: p⁻⁶ على 8 في 6q p⁷. الـ p: minus 6 زائد 7 = 1. والـ q: عندنا q¹ من الـ 6q فوق، وq⁴ فوق كمان، فمجموعهم q أس 5، ومفيش q تحت خالص."
+    },
+    {
+     "start": 57.84,
+     "dur": 7.88,
+     "katex": "=\\dfrac{3pq^{5}}{4}",
+     "line": "6 على 8 = تلاتة على أربعة، يعني 3pq⁵/4، (c)."
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "topic": "Integer exponents",
+   "question": "Simplify, leaving only positive exponents: $\\left(\\dfrac{z^{2}y^{-1}x^{-3}}{x^{-8}z^{6}y^{4}}\\right)^{-4}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{x^{20}}{y^{20}z^{16}}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{z^{16}}{y^{20}x^{20}}"
+    },
+    {
+     "key": "c",
+     "katex": "y^{20}z^{16}x^{20}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "d",
+   "trap": "Raising the whole bracket to $-4$ first multiplies four subtractions at once.",
+   "audio": "audio/problem-08.mp3",
+   "duration_sec": 41.84,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 11.56,
+     "katex": "\\left(\\dfrac{z^{2}y^{-1}x^{-3}}{x^{-8}z^{6}y^{4}}\\right)^{-4}",
+     "line": "الأس السالب بره الكسر كله. أسهل route: نبسّط اللي جوه الأول، وبعدين نرفع الناتج للأس. لو رفعنا الأول هنضرب ست عمليات في minus 4 ونتلغبط."
+    },
+    {
+     "start": 11.56,
+     "dur": 14.64,
+     "katex": "=x^{5}y^{-5}z^{-4}",
+     "line": "جوه: x: minus 3 ناقص minus 8 = 5. y: minus 1 ناقص 4 = minus 5. z: 2 ناقص 6 = minus 4."
+    },
+    {
+     "start": 26.2,
+     "dur": 5.28,
+     "katex": "=\\left(x^{5}y^{-5}z^{-4}\\right)^{-4}=x^{-20}y^{20}z^{16}",
+     "line": "دلوقتي نرفع للأس minus 4: كل أس يتضرب في minus 4."
+    },
+    {
+     "start": 31.48,
+     "dur": 10.36,
+     "katex": "=\\dfrac{z^{16}y^{20}}{x^{20}}",
+     "line": "x عليها أس سالب، فتنزل تحت: z¹⁶y²⁰ على x²⁰. الشكل ده مش موجود في الاختيارات، يعني (d)."
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "topic": "Integer exponents",
+   "question": "Simplify: $\\left(x-y^{-1}\\right)^{-1}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{xy-1}{y}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{y}{x-1}"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{y}{xy-1}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "$(x-y^{-1})^{-1}\\\\neq x^{-1}-y$: a power never distributes over a sum or a difference.",
+   "audio": "audio/problem-09.mp3",
+   "duration_sec": 38.04,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 12.04,
+     "katex": "\\left(x-y^{-1}\\right)^{-1}",
+     "line": "ده سؤال الامتحان بالحرف. الشكل اللي بيخدع: bracket فيه طرح، وفيه exponent سالب جوه. أول قرار: ممنوع نوزّع الأس على حدين بينهم جمع أو طرح."
+    },
+    {
+     "start": 12.04,
+     "dur": 4.52,
+     "katex": "x-y^{-1}=x-\\dfrac{1}{y}",
+     "line": "الـ route الصح: نبسّط اللي جوه الـ bracket الأول، نخليه كسر واحد."
+    },
+    {
+     "start": 16.56,
+     "dur": 6.36,
+     "katex": "=\\dfrac{xy-1}{y}",
+     "line": "توحيد مقام: xy على y ناقص واحد على y = (xy−1) على y."
+    },
+    {
+     "start": 22.92,
+     "dur": 8.04,
+     "katex": "\\left(\\dfrac{xy-1}{y}\\right)^{-1}=\\dfrac{y}{xy-1}",
+     "line": "الأس minus 1 معناها نقلب الكسر بس: (xy−1)/y يبقى y/(xy−1)."
+    },
+    {
+     "start": 30.96,
+     "dur": 7.08,
+     "katex": "=\\dfrac{y}{xy-1}",
+     "line": "يعني (c). والإجابة الغلط المشهورة 1/x − y، وهي اللي بتطلع لما حد يوزّع الأس."
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "topic": "Integer exponents",
+   "question": "Simplify: $\\left(x^{-1}+y^{-1}\\right)^{-1}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{xy}{x+y}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{x+y}{xy}"
+    },
+    {
+     "key": "c",
+     "katex": "x+y"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "$x+y$ is the answer you get if you forget to flip.",
+   "audio": "audio/problem-10.mp3",
+   "duration_sec": 21.48,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.52,
+     "katex": "\\left(x^{-1}+y^{-1}\\right)^{-1}",
+     "line": "نفس الـ pattern بالظبط: bracket فيه جمع، ومرفوع لأس سالب. أول قرار: ممنوع التوزيع."
+    },
+    {
+     "start": 7.52,
+     "dur": 6.6,
+     "katex": "\\dfrac{1}{x}+\\dfrac{1}{y}=\\dfrac{y+x}{xy}",
+     "line": "نجمع جوه الأول: واحد على x زائد واحد على y، المقام المشترك xy."
+    },
+    {
+     "start": 14.12,
+     "dur": 2.64,
+     "katex": "\\left(\\dfrac{x+y}{xy}\\right)^{-1}",
+     "line": "نقلب الكسر للأس minus 1."
+    },
+    {
+     "start": 16.76,
+     "dur": 4.72,
+     "katex": "=\\dfrac{xy}{x+y}",
+     "line": "يبقى xy على (x+y)، (a)."
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "topic": "Integer exponents",
+   "question": "Simplify: $\\left(x^{-2}-y^{-2}\\right)^{-1}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{x^{2}y^{2}}{x^{2}-y^{2}}"
+    },
+    {
+     "key": "b",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{y^{2}-x^{2}}{x^{2}y^{2}}"
+    },
+    {
+     "key": "d",
+     "katex": "\\dfrac{x^{2}y^{2}}{y^{2}-x^{2}}"
+    }
+   ],
+   "correct": "d",
+   "trap": "Writing $\\\\frac{x^{2}y^{2}}{x^{2}-y^{2}}$: the order of the subtraction must be kept.",
+   "audio": "audio/problem-11.mp3",
+   "duration_sec": 23.84,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 6.2,
+     "katex": "\\left(x^{-2}-y^{-2}\\right)^{-1}",
+     "line": "نفس الفكرة، بس بالتربيع. الخطوتين الثابتين: كسر واحد جوه، وبعدين نقلب."
+    },
+    {
+     "start": 6.2,
+     "dur": 7.48,
+     "katex": "\\dfrac{1}{x^{2}}-\\dfrac{1}{y^{2}}=\\dfrac{y^{2}-x^{2}}{x^{2}y^{2}}",
+     "line": "واحد على x تربيع ناقص واحد على y تربيع، المقام المشترك x²y²."
+    },
+    {
+     "start": 13.68,
+     "dur": 9.08,
+     "katex": "=\\dfrac{x^{2}y^{2}}{y^{2}-x^{2}}",
+     "line": "نقلب: x²y² على (y² − x²). ترتيب الطرح مهم: y الأول لأنها اللي كانت فوق في البسط."
+    },
+    {
+     "start": 22.76,
+     "dur": 1.08,
+     "katex": "=\\dfrac{x^{2}y^{2}}{y^{2}-x^{2}}",
+     "line": "يعني (d)."
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "topic": "Integer exponents",
+   "question": "Simplify: $\\dfrac{a^{-1}-b^{-1}}{a^{-2}-b^{-2}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{ab}{a+b}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{a+b}{ab}"
+    },
+    {
+     "key": "c",
+     "katex": "a-b"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "Not cancelling $(b-a)$ is what makes it look long; it always cancels here.",
+   "audio": "audio/problem-12.mp3",
+   "duration_sec": 33.52,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 6.24,
+     "katex": "\\dfrac{a^{-1}-b^{-1}}{a^{-2}-b^{-2}}",
+     "line": "كسر جوه كسر. الـ route الثابت: كل واحد من الاتنين يبقى كسر واحد، وبعدين نقسم."
+    },
+    {
+     "start": 6.24,
+     "dur": 5.72,
+     "katex": "\\dfrac{1}{a}-\\dfrac{1}{b}=\\dfrac{b-a}{ab}",
+     "line": "الـ numerator: واحد على a ناقص واحد على b = (b−a)/ab."
+    },
+    {
+     "start": 11.96,
+     "dur": 11.04,
+     "katex": "\\dfrac{1}{a^{2}}-\\dfrac{1}{b^{2}}=\\dfrac{b^{2}-a^{2}}{a^{2}b^{2}}=\\dfrac{(b-a)(b+a)}{a^{2}b^{2}}",
+     "line": "الـ denominator: (b² − a²)/a²b²، وb² − a² = (b−a)(b+a)."
+    },
+    {
+     "start": 23.0,
+     "dur": 5.24,
+     "katex": "\\dfrac{b-a}{ab}\\cdot\\dfrac{a^{2}b^{2}}{(b-a)(b+a)}",
+     "line": "نقسم: نضرب في المقلوب، والـ (b−a) يتشال من فوق ومن تحت."
+    },
+    {
+     "start": 28.24,
+     "dur": 5.28,
+     "katex": "=\\dfrac{ab}{a+b}",
+     "line": "يفضل ab على (a+b)، (a)."
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "topic": "Rational exponents",
+   "question": "Evaluate: $36^{\\frac{1}{2}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "b",
+     "katex": "18"
+    },
+    {
+     "key": "c",
+     "katex": "1296"
+    },
+    {
+     "key": "d",
+     "katex": "6"
+    }
+   ],
+   "correct": "d",
+   "trap": "18 is half of 36, not the root of 36.",
+   "audio": "audio/problem-13.mp3",
+   "duration_sec": 24.72,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 11.28,
+     "katex": "36^{\\frac{1}{2}}",
+     "line": "أول حاجة نفهمها: الـ rational exponent معناه root. المقام بيقول أي root، والـ numerator بيقول أي power. هنا المقام 2، يبقى square root."
+    },
+    {
+     "start": 11.28,
+     "dur": 9.2,
+     "katex": "36^{\\frac{1}{2}}=\\sqrt{36}",
+     "line": "مقام الكسر 2 يعني square root، والـ numerator واحد يعني مفيش power زيادة. يبقى السؤال ببساطة: إيه اللي مربعه 36؟"
+    },
+    {
+     "start": 20.48,
+     "dur": 4.24,
+     "katex": "=6",
+     "line": "ستة، لأن 6² = 36. يعني (d)."
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "topic": "Rational exponents",
+   "question": "Evaluate: $(-125)^{\\frac{1}{3}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "5"
+    },
+    {
+     "key": "b",
+     "katex": "-5"
+    },
+    {
+     "key": "c",
+     "katex": "\\text{no real value}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "$-5$ not $5$: an odd root keeps the sign of the base.",
+   "audio": "audio/problem-14.mp3",
+   "duration_sec": 23.76,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 10.04,
+     "katex": "(-125)^{\\frac{1}{3}}",
+     "line": "المقام 3 يعني cube root، والـ base سالب. هنا لازم تسأل نفسك سؤال قبل ما تبدأ: هل الـ cube root بتاع عدد سالب موجود؟"
+    },
+    {
+     "start": 10.04,
+     "dur": 7.64,
+     "katex": "\\sqrt[3]{-125}=-\\sqrt[3]{125}",
+     "line": "أيوه، الـ odd root بيقبل السالب، لأن عدد سالب مكعبه سالب. الـ even root بس هو اللي مرفوض للسالب."
+    },
+    {
+     "start": 17.68,
+     "dur": 6.08,
+     "katex": "=-5",
+     "line": "خمسة مكعبها 125، يبقى الجواب minus 5، (b)."
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "topic": "Rational exponents",
+   "question": "Evaluate: $-16^{\\frac{3}{2}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "64"
+    },
+    {
+     "key": "b",
+     "katex": "-4096"
+    },
+    {
+     "key": "c",
+     "katex": "-64"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "$(-16)^{3/2}$ would have no real value; here the minus is outside, so the question is fine.",
+   "audio": "audio/problem-15.mp3",
+   "duration_sec": 22.32,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 8.44,
+     "katex": "-16^{\\frac{3}{2}}=-\\left(16^{\\frac{3}{2}}\\right)",
+     "line": "خد بالك من الشكل: الـ minus بره خالص، مش جوه الـ bracket. يعني الـ power على الـ 16 بس، وبعدين نحط الـ minus."
+    },
+    {
+     "start": 8.44,
+     "dur": 7.12,
+     "katex": "16^{\\frac{3}{2}}=\\left(\\sqrt{16}\\right)^{3}=4^{3}",
+     "line": "16 أس نص = square root = 4، وبعدين الأس 3 من الـ numerator."
+    },
+    {
+     "start": 15.56,
+     "dur": 6.76,
+     "katex": "=-(64)=-64",
+     "line": "4 مكعب = 64، ونحط الـ minus اللي بره: minus 64، (c)."
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "topic": "Rational exponents",
+   "question": "Evaluate: $27^{-\\frac{5}{3}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "243"
+    },
+    {
+     "key": "b",
+     "katex": "-243"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{1}{45}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "d",
+   "trap": "$3^{5}=243$, not $45$. And the answer is not listed, so (d) is the correct key.",
+   "audio": "audio/problem-16.mp3",
+   "duration_sec": 38.68,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 10.76,
+     "katex": "27^{-\\frac{5}{3}}=\\left(3^{3}\\right)^{-\\frac{5}{3}}",
+     "line": "الأس سالب، والـ base 27 = 3 مكعب. الـ route: نفك الـ 27 الأول، لأن كل حاجة هتبقى في صورة 3."
+    },
+    {
+     "start": 10.76,
+     "dur": 8.96,
+     "katex": "=3^{-5}",
+     "line": "قوة فوق قوة: 3 في minus خمسة على تلاتة = minus 5. يعني 3 أس minus 5."
+    },
+    {
+     "start": 19.72,
+     "dur": 10.64,
+     "katex": "=\\dfrac{1}{243}",
+     "line": "الأس السالب ينزل تحت: واحد على 3 أس 5، و3 أس 5 = 243، يعني واحد على 243."
+    },
+    {
+     "start": 30.36,
+     "dur": 8.32,
+     "katex": "=\\dfrac{1}{3^{5}}=\\dfrac{1}{243}",
+     "line": "الشكل ده مش في الاختيارات، يبقى (d) None of these. اللي هيختار 1/45 يبقى عمل 3×15 بدل 3⁵."
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "topic": "Rational exponents",
+   "question": "Evaluate: $\\left(\\dfrac{9}{4}\\right)^{\\frac{1}{2}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{9}{4}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{3}{2}"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{81}{16}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "$\\\\frac{81}{16}$ is the square, not the root: the exponent is $+\\\\frac12$.",
+   "audio": "audio/problem-17.mp3",
+   "duration_sec": 12.72,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.68,
+     "katex": "\\left(\\dfrac{9}{4}\\right)^{\\frac{1}{2}}",
+     "line": "كسر مرفوع لأس نص. الـ rule: الأس على الـ numerator وعلى الـ denominator، مش على الكسر كوحدة."
+    },
+    {
+     "start": 7.68,
+     "dur": 3.28,
+     "katex": "=\\dfrac{\\sqrt{9}}{\\sqrt{4}}",
+     "line": "يبقى square root تسعة على square root أربعة."
+    },
+    {
+     "start": 10.96,
+     "dur": 1.76,
+     "katex": "=\\dfrac{3}{2}",
+     "line": "تلاتة على اتنين، (b)."
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "topic": "Rational exponents",
+   "question": "Evaluate: $\\left(\\dfrac{8}{343}\\right)^{-\\frac{2}{3}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{4}{49}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{49}{2}"
+    },
+    {
+     "key": "c",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "d",
+     "katex": "\\dfrac{49}{4}"
+    }
+   ],
+   "correct": "d",
+   "trap": "$\\\\frac{4}{49}$ comes from applying the $-\\\\frac23$ as if it were $-1$ and then squaring wrongly.",
+   "audio": "audio/problem-18.mp3",
+   "duration_sec": 20.28,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 8.0,
+     "katex": "\\left(\\dfrac{8}{343}\\right)^{-\\frac{2}{3}}=\\left(\\dfrac{343}{8}\\right)^{\\frac{2}{3}}",
+     "line": "تلات حاجات في السؤال: كسر، أس سالب، ومقام الأس 3. نبدأ بالأسهل: الأس السالب يقلب الكسر."
+    },
+    {
+     "start": 8.0,
+     "dur": 8.84,
+     "katex": "=\\left(\\sqrt[3]{\\dfrac{343}{8}}\\right)^{2}=\\left(\\dfrac{7}{2}\\right)^{2}",
+     "line": "دلوقتي 8 = 2³ و343 = 7³، فالـ cube root بيسيب 7 على 2."
+    },
+    {
+     "start": 16.84,
+     "dur": 3.44,
+     "katex": "=\\dfrac{49}{4}",
+     "line": "نربع: 49 على 4، (d)."
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "topic": "Rational exponents",
+   "question": "Simplify, leaving only positive exponents: $\\left(a^{3}b^{-\\frac{1}{4}}\\right)^{\\frac{2}{3}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{a^{2}}{b^{\\frac{1}{6}}}"
+    },
+    {
+     "key": "b",
+     "katex": "a^{2}b^{\\frac{1}{6}}"
+    },
+    {
+     "key": "c",
+     "katex": "a^{\\frac{2}{3}}b^{\\frac{1}{6}}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "Multiplying $-\\\\frac14\\\\cdot\\\\frac23$ gives $-\\\\frac16$; a sign slip here is the whole question.",
+   "audio": "audio/problem-19.mp3",
+   "duration_sec": 21.64,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.84,
+     "katex": "\\left(a^{3}b^{-\\frac{1}{4}}\\right)^{\\frac{2}{3}}",
+     "line": "bracket مرفوع لأس كسري. نفس قانون قوة فوق قوة: نضرب الأسس، والكسور تتضرب عادي."
+    },
+    {
+     "start": 7.84,
+     "dur": 7.36,
+     "katex": "=a^{2}b^{-\\frac{1}{6}}",
+     "line": "للـ a: 3 في تلتين = 2. للـ b: minus ربع في تلتين = minus سدس."
+    },
+    {
+     "start": 15.2,
+     "dur": 6.44,
+     "katex": "=\\dfrac{a^{2}}{b^{\\frac{1}{6}}}",
+     "line": "الـ b عليها أس سالب، فتنزل تحت المقام: a² على b أس سدس، (a)."
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "topic": "Rational exponents",
+   "question": "Simplify: $x^{\\frac{1}{2}}\\,x^{-\\frac{1}{6}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "x^{-\\frac{1}{3}}"
+    },
+    {
+     "key": "b",
+     "katex": "x^{\\frac{2}{3}}"
+    },
+    {
+     "key": "c",
+     "katex": "x^{\\frac{1}{3}}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "Subtracting the fractions without a common denominator gives $x^{\\\\frac13}$ only by luck; write the sixths out.",
+   "audio": "audio/problem-20.mp3",
+   "duration_sec": 21.44,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.04,
+     "katex": "x^{\\frac{1}{2}}\\,x^{-\\frac{1}{6}}",
+     "line": "ضرب نفس الأساس معناها جمع الأسس. الأساس واحد (x)، فالـ route واضح من أول نظرة."
+    },
+    {
+     "start": 7.04,
+     "dur": 9.56,
+     "katex": "x^{\\frac{1}{2}-\\frac{1}{6}}=x^{\\frac{3-1}{6}}=x^{\\frac{2}{6}}",
+     "line": "نجمع الكسرين: نص ناقص سدس، المقام المشترك ستة: تلاتة على ستة ناقص واحد على ستة = اتنين على ستة."
+    },
+    {
+     "start": 16.6,
+     "dur": 4.84,
+     "katex": "=x^{\\frac{1}{3}}",
+     "line": "نختصر: x أس تلت، (c)."
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "topic": "Radicals and rationalising",
+   "question": "Evaluate: $\\sqrt[4]{81}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "3"
+    },
+    {
+     "key": "b",
+     "katex": "9"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{81}{4}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "9 is the square root; the index is 4, so it is 3.",
+   "audio": "audio/problem-21.mp3",
+   "duration_sec": 22.32,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 8.52,
+     "katex": "\\sqrt[4]{81}",
+     "line": "الـ index هنا 4، يعني fourth root، مش square root. أول حاجة نبص على الرقم الصغير فوق علامة الـ root."
+    },
+    {
+     "start": 8.52,
+     "dur": 9.0,
+     "katex": "3^{4}=81",
+     "line": "نسأل: إيه العدد اللي لو ضربناه في نفسه أربع مرات يطلع 81؟ 3⁴ = 81."
+    },
+    {
+     "start": 17.52,
+     "dur": 4.8,
+     "katex": "=3",
+     "line": "يبقى الجواب 3، (a). اللي هيختار 9 يبقى حسبها square root."
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "topic": "Radicals and rationalising",
+   "question": "Evaluate: $\\sqrt[3]{-512}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "8"
+    },
+    {
+     "key": "b",
+     "katex": "-8"
+    },
+    {
+     "key": "c",
+     "katex": "\\text{no real value}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "Choosing 'no real value' is the trap: that rule belongs to even roots only.",
+   "audio": "audio/problem-22.mp3",
+   "duration_sec": 21.28,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 6.36,
+     "katex": "\\sqrt[3]{-512}",
+     "line": "index 3، وده odd، والـ base سالب. القاعدة: الـ odd root بياخد السالب عادي."
+    },
+    {
+     "start": 6.36,
+     "dur": 11.68,
+     "katex": "=-\\sqrt[3]{512}=-8",
+     "line": "512 = 8³، لأن 8×8×8 = 512. وبما إن الـ index فردي، الـ minus يطلع بره الـ root."
+    },
+    {
+     "start": 18.04,
+     "dur": 3.24,
+     "katex": "=-8",
+     "line": "الجواب minus 8، (b)."
+    }
+   ]
+  },
+  {
+   "index": 23,
+   "topic": "Radicals and rationalising",
+   "question": "Evaluate: $\\sqrt[3]{1000}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "100"
+    },
+    {
+     "key": "b",
+     "katex": "10\\sqrt{10}"
+    },
+    {
+     "key": "c",
+     "katex": "10"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "$10\\\\sqrt{10}$ is the square-root style answer; the index is 3.",
+   "audio": "audio/problem-23.mp3",
+   "duration_sec": 11.4,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 4.6,
+     "katex": "\\sqrt[3]{1000}",
+     "line": "cube root، فالسؤال: إيه العدد اللي مكعبه 1000؟"
+    },
+    {
+     "start": 4.6,
+     "dur": 4.52,
+     "katex": "1000=10^{3}",
+     "line": "1000 = 10 × 10 × 10، يعني 10³."
+    },
+    {
+     "start": 9.12,
+     "dur": 2.28,
+     "katex": "=10",
+     "line": "يبقى الجواب 10، (c)."
+    }
+   ]
+  },
+  {
+   "index": 24,
+   "topic": "Radicals and rationalising",
+   "question": "Simplify, assume $x>0$: $\\sqrt[3]{x^{8}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "x^{2}\\sqrt[3]{x^{2}}"
+    },
+    {
+     "key": "b",
+     "katex": "x^{2}\\sqrt[3]{x}"
+    },
+    {
+     "key": "c",
+     "katex": "x^{4}\\sqrt[3]{x^{2}}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "Taking $x^{4}$ out doubles the index: the exponent you pull out is $8/3$ rounded down.",
+   "audio": "audio/problem-24.mp3",
+   "duration_sec": 26.92,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 9.12,
+     "katex": "\\sqrt[3]{x^{8}}",
+     "line": "جوه الـ root أس أكبر من الـ index. الـ route: نطلع أكبر عدد صحيح من الـ 8 يقبل القسمة على 3، ونفضل الباقي جوه."
+    },
+    {
+     "start": 9.12,
+     "dur": 10.08,
+     "katex": "=x^{\\frac{8}{3}}=x^{2+\\frac{2}{3}}=x^{2}\\,x^{\\frac{2}{3}}",
+     "line": "8 = 6 + 2، والـ 6 يقبل القسمة على 3، فـ x⁶ يطلع منها x². والباقي x² يفضل جوه الـ root."
+    },
+    {
+     "start": 19.2,
+     "dur": 7.72,
+     "katex": "=x^{2}\\sqrt[3]{x^{2}}",
+     "line": "الأس الكسري نكتبه root تاني: x² في ∛(x²)، (a)."
+    }
+   ]
+  },
+  {
+   "index": 25,
+   "topic": "Radicals and rationalising",
+   "question": "Simplify, assume $y>0$: $\\sqrt{8y^{3}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "4y\\sqrt{2y}"
+    },
+    {
+     "key": "b",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "c",
+     "katex": "2\\sqrt{2y^{3}}"
+    },
+    {
+     "key": "d",
+     "katex": "2y\\sqrt{2y}"
+    }
+   ],
+   "correct": "d",
+   "trap": "$4y\\\\sqrt{2y}$: the 4 comes from squaring the 2 again.",
+   "audio": "audio/problem-25.mp3",
+   "duration_sec": 24.72,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 5.84,
+     "katex": "\\sqrt{8y^{3}}=\\sqrt{8}\\cdot\\sqrt{y^{3}}",
+     "line": "عندنا رقم وحرف جوه square root. نفصلهم: الرقم لوحده والحرف لوحده."
+    },
+    {
+     "start": 5.84,
+     "dur": 12.52,
+     "katex": "=2\\sqrt{2}\\cdot y\\sqrt{y}",
+     "line": "8 = 4×2، فـ √8 = 2√2. وy³ = y²·y، فـ √(y³) = y√y."
+    },
+    {
+     "start": 18.36,
+     "dur": 6.36,
+     "katex": "=2y\\sqrt{2y}",
+     "line": "نجمع اللي بره مع بعض واللي جوه مع بعض: 2y√(2y)، (d)."
+    }
+   ]
+  },
+  {
+   "index": 26,
+   "topic": "Radicals and rationalising",
+   "question": "Rationalise the denominator: $\\dfrac{6}{\\sqrt{x}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "6\\sqrt{x}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{6\\sqrt{x}}{x}"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{\\sqrt{6x}}{x}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "$6\\\\sqrt{x}$ alone changes the value: you must multiply top and bottom by the same thing.",
+   "audio": "audio/problem-26.mp3",
+   "duration_sec": 22.4,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.96,
+     "katex": "\\dfrac{6}{\\sqrt{x}}",
+     "line": "كلمة rationalise معناها: ممنوع root في المقام. والـ route: نضرب فوق وتحت في نفس الحاجة اللي تخلص منه."
+    },
+    {
+     "start": 7.96,
+     "dur": 6.12,
+     "katex": "=\\dfrac{6}{\\sqrt{x}}\\cdot\\dfrac{\\sqrt{x}}{\\sqrt{x}}",
+     "line": "عشان نخلص من √x تحت، نضرب فوق وتحت في √x. ده مسموح لأنه واحد."
+    },
+    {
+     "start": 14.08,
+     "dur": 8.32,
+     "katex": "=\\dfrac{6\\sqrt{x}}{x}",
+     "line": "تحت: √x·√x = x. فوق: 6√x. يبقى 6√x على x، (b)."
+    }
+   ]
+  },
+  {
+   "index": 27,
+   "topic": "Radicals and rationalising",
+   "question": "Rationalise the denominator: $\\dfrac{9}{\\sqrt[3]{2x}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{9\\sqrt[3]{2x}}{2x}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{9\\sqrt[3]{4x}}{2x}"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{9\\sqrt[3]{4x^{2}}}{2x}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "Multiplying by $\\\\sqrt[3]{2x}$ leaves $\\\\sqrt[3]{4x^{2}}$ in the denominator: you need the exponent to reach the index.",
+   "audio": "audio/problem-27.mp3",
+   "duration_sec": 33.56,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.92,
+     "katex": "\\dfrac{9}{\\sqrt[3]{2x}}",
+     "line": "cube root في المقام. هنا مش هنضرب في ∛(2x) زي ما بنعمل مع square root، لأننا محتاجين الأس يوصل 3."
+    },
+    {
+     "start": 7.92,
+     "dur": 10.92,
+     "katex": "=\\dfrac{9}{\\sqrt[3]{2x}}\\cdot\\dfrac{\\sqrt[3]{4x^{2}}}{\\sqrt[3]{4x^{2}}}",
+     "line": "اللي جوه ∛(2x) أسّه 1، ومحتاجين 3. يبقى نضرب في ∛((2x)²) = ∛(4x²)."
+    },
+    {
+     "start": 18.84,
+     "dur": 14.72,
+     "katex": "=\\dfrac{9\\sqrt[3]{4x^{2}}}{2x}",
+     "line": "تحت: ∛(8x³) = 2x. فوق: 9∛(4x²). يبقى 9∛(4x²) على 2x، (c)."
+    }
+   ]
+  },
+  {
+   "index": 28,
+   "topic": "Radicals and rationalising",
+   "question": "Rationalise the denominator: $\\dfrac{4}{\\sqrt{x}+2\\sqrt{y}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{4\\left(\\sqrt{x}+2\\sqrt{y}\\right)}{x+4y}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{4\\left(\\sqrt{x}-2\\sqrt{y}\\right)}{x-2y}"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{4\\left(\\sqrt{x}-2\\sqrt{y}\\right)}{x-4y}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "The square of $2\\\\sqrt{y}$ is $4y$, not $2y$.",
+   "audio": "audio/problem-28.mp3",
+   "duration_sec": 35.4,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 11.0,
+     "katex": "\\dfrac{4}{\\sqrt{x}+2\\sqrt{y}}",
+     "line": "المقام مجموع فيه root. هنا ممنوع نضرب في √x − 2√y من غير ما نفكر: القاعدة اسمها conjugate، يعني نفس الحدين بإشارة معاكسة."
+    },
+    {
+     "start": 11.0,
+     "dur": 5.48,
+     "katex": "=\\dfrac{4}{\\sqrt{x}+2\\sqrt{y}}\\cdot\\dfrac{\\sqrt{x}-2\\sqrt{y}}{\\sqrt{x}-2\\sqrt{y}}",
+     "line": "نضرب فوق وتحت في الـ conjugate: (√x − 2√y)."
+    },
+    {
+     "start": 16.48,
+     "dur": 12.8,
+     "katex": "=\\dfrac{4\\left(\\sqrt{x}-2\\sqrt{y}\\right)}{x-4y}",
+     "line": "تحت: (√x)² − (2√y)² = x − 4y. الفرق بين مربعين، والـ roots بتختفي."
+    },
+    {
+     "start": 29.28,
+     "dur": 6.12,
+     "katex": "=\\dfrac{4\\left(\\sqrt{x}-2\\sqrt{y}\\right)}{x-4y}",
+     "line": "يعني (c). لو ضربت في نفس الإشارة، الـ root مش هيروح، وده أشهر غلطة."
+    }
+   ]
+  },
+  {
+   "index": 29,
+   "topic": "Radicals and rationalising",
+   "question": "Rationalise the denominator: $\\dfrac{10}{3-5\\sqrt{x}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{10\\left(3+5\\sqrt{x}\\right)}{9-25x}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{10\\left(3-5\\sqrt{x}\\right)}{9-25x}"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{10\\left(3+5\\sqrt{x}\\right)}{9+25x}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "$9+25x$ in the denominator: the conjugate always produces a difference of squares.",
+   "audio": "audio/problem-29.mp3",
+   "duration_sec": 23.44,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 6.36,
+     "katex": "\\dfrac{10}{3-5\\sqrt{x}}",
+     "line": "مقام فيه طرح وroot. نفس الـ pattern: conjugate، والإشارة الوسطى تتعكس."
+    },
+    {
+     "start": 6.36,
+     "dur": 3.8,
+     "katex": "=\\dfrac{10}{3-5\\sqrt{x}}\\cdot\\dfrac{3+5\\sqrt{x}}{3+5\\sqrt{x}}",
+     "line": "الـ conjugate هنا (3 + 5√x)."
+    },
+    {
+     "start": 10.16,
+     "dur": 11.88,
+     "katex": "=\\dfrac{10\\left(3+5\\sqrt{x}\\right)}{9-25x}",
+     "line": "تحت: 9 − 25x، لأن (5√x)² = 25x. فوق: 10(3 + 5√x)."
+    },
+    {
+     "start": 22.04,
+     "dur": 1.4,
+     "katex": "=\\dfrac{10\\left(3+5\\sqrt{x}\\right)}{9-25x}",
+     "line": "يعني (a)."
+    }
+   ]
+  },
+  {
+   "index": 30,
+   "topic": "Radicals and rationalising",
+   "question": "Simplify, assume $x,y,z>0$: $\\sqrt[4]{4x^{3}y}\\cdot\\sqrt[4]{8x^{2}y^{3}z^{5}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "4xyz\\sqrt[4]{2xz}"
+    },
+    {
+     "key": "b",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "c",
+     "katex": "2xyz\\sqrt[4]{xz}"
+    },
+    {
+     "key": "d",
+     "katex": "2xyz\\sqrt[4]{2xz}"
+    }
+   ],
+   "correct": "d",
+   "trap": "$\\\\sqrt[4]{32}$ is $2\\\\sqrt[4]{2}$, not $4\\\\sqrt[4]{2}$: $16=2^{4}$ gives one 2 out, and 32 has five 2s.",
+   "audio": "audio/problem-30.mp3",
+   "duration_sec": 31.28,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 6.36,
+     "katex": "\\sqrt[4]{4x^{3}y}\\cdot\\sqrt[4]{8x^{2}y^{3}z^{5}}=\\sqrt[4]{32x^{5}y^{4}z^{5}}",
+     "line": "نفس الـ index (4) في الاتنين، فالقاعدة: نضرب اللي جوه مع بعض تحت root واحد."
+    },
+    {
+     "start": 6.36,
+     "dur": 18.64,
+     "katex": "=\\sqrt[4]{16\\cdot 2\\cdot x^{4}\\cdot x\\cdot y^{4}\\cdot z^{4}\\cdot z}",
+     "line": "دلوقتي نطلع كل حاجة أسها 4 أو أكتر: 32 = 16×2 فـ 2 يطلع منها، وy⁴ تطلع y كاملة، وx⁵ = x⁴·x، وz⁵ = z⁴·z."
+    },
+    {
+     "start": 25.0,
+     "dur": 5.24,
+     "katex": "=2xyz\\sqrt[4]{2xz}",
+     "line": "نطلع: 2xy z بره، ونفضل ∜(2xz) جوه."
+    },
+    {
+     "start": 30.24,
+     "dur": 1.04,
+     "katex": "=2xyz\\sqrt[4]{2xz}",
+     "line": "يعني (d)."
+    }
+   ]
+  },
+  {
+   "index": 31,
+   "topic": "Polynomials, factoring and rational expressions",
+   "question": "Perform the operation: $(4x^{6}-3x)(4x^{6}+3x)$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "16x^{12}+9x^{2}"
+    },
+    {
+     "key": "b",
+     "katex": "16x^{12}-24x^{7}+9x^{2}"
+    },
+    {
+     "key": "c",
+     "katex": "16x^{12}-9x^{2}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "$16x^{12}+9x^{2}$ comes from forgetting the middle terms cancel.",
+   "audio": "audio/problem-31.mp3",
+   "duration_sec": 33.32,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 10.08,
+     "katex": "(4x^{6}-3x)(4x^{6}+3x)",
+     "line": "أول حاجة نبص على الشكل: bracketين، الأول فيه minus والتاني فيه plus، ونفس الحدين. ده difference of two squares، مش محتاج ضرب كامل."
+    },
+    {
+     "start": 10.08,
+     "dur": 6.84,
+     "katex": "=A^{2}-B^{2},\\quad A=4x^{6},\\;B=3x",
+     "line": "القاعدة: (A−B)(A+B) = A² − B². الـ middle terms بيتشالوا مع بعض."
+    },
+    {
+     "start": 16.92,
+     "dur": 9.16,
+     "katex": "=16x^{12}-9x^{2}",
+     "line": "نربع كل حد: (4x⁶)² = 16x¹²، و(3x)² = 9x²."
+    },
+    {
+     "start": 26.08,
+     "dur": 7.24,
+     "katex": "=16x^{12}-9x^{2}",
+     "line": "يعني (c). لو ضربت الأربع حدود هتوصل لنفس الحاجة، بس في وقت أكتر وفرصة غلط أكبر."
+    }
+   ]
+  },
+  {
+   "index": 32,
+   "topic": "Polynomials, factoring and rational expressions",
+   "question": "Factor completely: $x^{2}-2x-8$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "(x+4)(x-2)"
+    },
+    {
+     "key": "b",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "c",
+     "katex": "(x-8)(x+1)"
+    },
+    {
+     "key": "d",
+     "katex": "(x-4)(x+2)"
+    }
+   ],
+   "correct": "d",
+   "trap": "$(x+4)(x-2)$ gives $+2x$: the middle sign belongs to the larger number.",
+   "audio": "audio/problem-32.mp3",
+   "duration_sec": 30.52,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 10.6,
+     "katex": "x^{2}-2x-8",
+     "line": "مفيش common factor بين الحدود التلاتة، فالـ route هو factoring بحدين. نسأل سؤالين: إيه الرقمين اللي ضربهم minus 8 ومجموعهم minus 2؟"
+    },
+    {
+     "start": 10.6,
+     "dur": 9.56,
+     "katex": "(x-4)(x+2)",
+     "line": "الضرب سالب يبقى الإشارات مختلفة. الفرق بينهم 2، فالرقمين 4 و2، والكبير ياخد إشارة الوسط: minus 4."
+    },
+    {
+     "start": 20.16,
+     "dur": 10.36,
+     "katex": "x^{2}+2x-4x-8=x^{2}-2x-8",
+     "line": "نتأكد بالضرب: x² + 2x − 4x − 8 = x² − 2x − 8. مظبوط."
+    }
+   ]
+  },
+  {
+   "index": 33,
+   "topic": "Polynomials, factoring and rational expressions",
+   "question": "Reduce to lowest terms: $\\dfrac{x^{2}+6x+9}{x^{2}-9}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{x-3}{x+3}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{(x+3)^{2}}{x-3}"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{x+3}{x-3}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "Leaving $(x+3)^{2}$ on top means you cancelled only one of the two factors.",
+   "audio": "audio/problem-33.mp3",
+   "duration_sec": 25.92,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.44,
+     "katex": "\\dfrac{x^{2}+6x+9}{x^{2}-9}",
+     "line": "كسر فيه تربيعي فوق وتربيعي تحت. أول قرار: ممنوع نختصر حدود، لازم factoring للاتنين الأول."
+    },
+    {
+     "start": 7.44,
+     "dur": 9.2,
+     "katex": "=\\dfrac{(x+3)(x+3)}{(x-3)(x+3)}",
+     "line": "فوق perfect square: (x+3)². تحت difference of two squares: (x−3)(x+3)."
+    },
+    {
+     "start": 16.64,
+     "dur": 9.28,
+     "katex": "=\\dfrac{x+3}{x-3},\\quad x\\neq -3",
+     "line": "الـ (x+3) مرة واحدة بتتشال من فوق ومن تحت، بشرط x ≠ −3. يفضل (x+3)/(x−3)."
+    }
+   ]
+  },
+  {
+   "index": 34,
+   "topic": "Polynomials, factoring and rational expressions",
+   "question": "Reduce to lowest terms: $\\dfrac{2x^{2}-x-28}{20-x-x^{2}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{2x+7}{x+5}"
+    },
+    {
+     "key": "b",
+     "katex": "-\\dfrac{2x+7}{x+5}"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{2x-7}{x-5}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "(a) is the answer if you drop the minus that comes from rewriting $20-x-x^{2}$.",
+   "audio": "audio/problem-34.mp3",
+   "duration_sec": 47.52,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 8.16,
+     "katex": "\\dfrac{2x^{2}-x-28}{20-x-x^{2}}",
+     "line": "الشكل ده أخطر من اللي قبله: الـ denominator مكتوب بترتيب مقلوب، وفيه معامل 2 فوق. نبدأ بالـ factoring."
+    },
+    {
+     "start": 8.16,
+     "dur": 14.08,
+     "katex": "2x^{2}-x-28=(2x+7)(x-4)",
+     "line": "فوق: عايزين رقمين ضربهم 2×(−28) = −56 ومجموعهم minus 1، يعني 7 وminus 8. يبقى (2x+7)(x−4)."
+    },
+    {
+     "start": 22.24,
+     "dur": 14.0,
+     "katex": "20-x-x^{2}=-(x+5)(x-4)",
+     "line": "تحت: نرتبه ونطلع minus بره: 20 − x − x² = −(x² + x − 20) = −(x+5)(x−4)."
+    },
+    {
+     "start": 36.24,
+     "dur": 11.28,
+     "katex": "=-\\dfrac{2x+7}{x+5}",
+     "line": "الـ (x−4) يتشال، ونفضل −(2x+7)/(x+5). الـ minus اللي طلع من الترتيب هو اللي بيفرق بين (a) و(b)."
+    }
+   ]
+  },
+  {
+   "index": 35,
+   "topic": "Intervals, linear and compound inequalities",
+   "question": "Solve and give the interval: $4(z+2)-1>5-7(4-z)$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "(-\\infty,10)"
+    },
+    {
+     "key": "b",
+     "katex": "(10,\\infty)"
+    },
+    {
+     "key": "c",
+     "katex": "(-\\infty,-10)"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "The minus in front of $-7(4-z)$ makes $+7z$; a sign slip here reverses the answer.",
+   "audio": "audio/problem-35.mp3",
+   "duration_sec": 39.04,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 6.84,
+     "katex": "4(z+2)-1>5-7(4-z)",
+     "line": "متباينة خطية. الـ route: نفك الأقواس، نجمع الـ z في ناحية والأرقام في ناحية، وبعدين نقسم."
+    },
+    {
+     "start": 6.84,
+     "dur": 12.68,
+     "katex": "4z+7>7z-23",
+     "line": "نفك: 4z + 8 − 1 > 5 − 28 + 7z، يعني 4z + 7 > 7z − 23."
+    },
+    {
+     "start": 19.52,
+     "dur": 9.92,
+     "katex": "30>3z\\;\\Rightarrow\\; z<10",
+     "line": "ننقل: 7 + 23 > 7z − 4z، يعني 30 > 3z، يعني z < 10."
+    },
+    {
+     "start": 29.44,
+     "dur": 9.6,
+     "katex": "z\\in(-\\infty,10)",
+     "line": "بالـ interval: من minus infinity لـ 10، و10 مش داخلة لأن العلامة أصغر تمامًا. يعني (−∞,10)، (a)."
+    }
+   ]
+  },
+  {
+   "index": 36,
+   "topic": "Intervals, linear and compound inequalities",
+   "question": "Solve and give the interval: $-1<4x+2<10$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\left[-\\dfrac{3}{4},2\\right]"
+    },
+    {
+     "key": "b",
+     "katex": "\\left(-\\dfrac{3}{4},2\\right)"
+    },
+    {
+     "key": "c",
+     "katex": "\\left(-2,\\dfrac{3}{4}\\right)"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "Open or closed brackets: the inequality is strict on both sides, so both ends are excluded.",
+   "audio": "audio/problem-36.mp3",
+   "duration_sec": 27.52,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.76,
+     "katex": "-1<4x+2<10",
+     "line": "الشكل ده compound inequality: العدد محصور بين اتنين. الـ route: نشتغل على التلاتة أطراف مع بعض."
+    },
+    {
+     "start": 7.76,
+     "dur": 6.32,
+     "katex": "-3<4x<8",
+     "line": "نطرح 2 من التلاتة: minus 3 < 4x < 8."
+    },
+    {
+     "start": 14.08,
+     "dur": 7.84,
+     "katex": "-\\dfrac{3}{4}<x<2",
+     "line": "نقسم على 4 (موجب، فالعلامات ما تتغيرش): minus تلاتة على أربعة < x < 2."
+    },
+    {
+     "start": 21.92,
+     "dur": 5.6,
+     "katex": "x\\in\\left(-\\dfrac{3}{4},2\\right)",
+     "line": "الطرفين مش داخلين، فالـ interval مفتوح: (−3/4, 2)، (b)."
+    }
+   ]
+  },
+  {
+   "index": 37,
+   "topic": "Intervals, linear and compound inequalities",
+   "question": "Solve and give the interval: $8\\le 3-5z<12$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\left[-\\dfrac{9}{5},-1\\right)"
+    },
+    {
+     "key": "b",
+     "katex": "\\left(-1,-\\dfrac{9}{5}\\right]"
+    },
+    {
+     "key": "c",
+     "katex": "\\left(-\\dfrac{9}{5},-1\\right]"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "Forgetting to flip: without the flip you get $[-9/5,-1)$ or something that is not even an interval.",
+   "audio": "audio/problem-37.mp3",
+   "duration_sec": 40.48,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 6.08,
+     "katex": "8\\le 3-5z<12",
+     "line": "compound inequality تاني، بس هنا فيه معامل سالب للـ z. ده اللي بيخلي السؤال مش سهل."
+    },
+    {
+     "start": 6.08,
+     "dur": 7.72,
+     "katex": "5\\le -5z<9",
+     "line": "نطرح 3 من التلاتة: 5 ≤ −5z < 9."
+    },
+    {
+     "start": 13.8,
+     "dur": 15.48,
+     "katex": "-1\\ge z>-\\dfrac{9}{5}",
+     "line": "دلوقتي نقسم على minus 5، والقسمة على سالب بتقلب العلامتين. من 5 ≤ −5z < 9 يبقى −1 ≥ z > −9/5."
+    },
+    {
+     "start": 29.28,
+     "dur": 11.2,
+     "katex": "z\\in\\left(-\\dfrac{9}{5},-1\\right]",
+     "line": "نرتبها بالشكل المعتاد: −9/5 < z ≤ −1. يعني (−9/5, −1]، (c)."
+    }
+   ]
+  },
+  {
+   "index": 38,
+   "topic": "Intervals, linear and compound inequalities",
+   "question": "If $0\\le x<3$, find $a$ and $b$ such that $a\\le 4x+1<b$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "a=1,\\ b=13"
+    },
+    {
+     "key": "b",
+     "katex": "a=0,\\ b=12"
+    },
+    {
+     "key": "c",
+     "katex": "a=1,\\ b=12"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "$b=12$ comes from forgetting the $+1$ on the upper end.",
+   "audio": "audio/problem-38.mp3",
+   "duration_sec": 24.32,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 10.28,
+     "katex": "0\\le x<3",
+     "line": "السؤال مش بيقول حل المتباينة، بيقول: عندك مدى للـ x، عايز نفس المدى للـ expression. الـ route: نطبّق نفس العمليات على الطرفين."
+    },
+    {
+     "start": 10.28,
+     "dur": 5.16,
+     "katex": "0\\le 4x<12",
+     "line": "نضرب في 4: 0 ≤ 4x < 12."
+    },
+    {
+     "start": 15.44,
+     "dur": 8.88,
+     "katex": "1\\le 4x+1<13",
+     "line": "نضيف 1: 1 ≤ 4x + 1 < 13، يبقى a = 1 وb = 13، (a)."
+    }
+   ]
+  },
+  {
+   "index": 39,
+   "topic": "Intervals, linear and compound inequalities",
+   "question": "Is $z=4$ a solution of $6z-z^{2}\\ge z^{2}+3$ ?",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\text{Yes}"
+    },
+    {
+     "key": "b",
+     "katex": "\\text{No}"
+    },
+    {
+     "key": "c",
+     "katex": "\\text{Only if } z>0"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "Solving the inequality instead of substituting wastes the whole question, and gives a set, not a yes or no.",
+   "audio": "audio/problem-39.mp3",
+   "duration_sec": 28.12,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.76,
+     "katex": "6z-z^{2}\\ge z^{2}+3,\\quad z=4",
+     "line": "سؤال من نوع is it a solution: ممنوع نحل المتباينة. الـ route: نعوّض بالرقم ونشوف اللي بيحصل."
+    },
+    {
+     "start": 7.76,
+     "dur": 6.8,
+     "katex": "6(4)-4^{2}=24-16=8",
+     "line": "الشمال: 6×4 − 4² = 24 − 16 = 8."
+    },
+    {
+     "start": 14.56,
+     "dur": 6.68,
+     "katex": "4^{2}+3=19",
+     "line": "اليمين: 4² + 3 = 16 + 3 = 19."
+    },
+    {
+     "start": 21.24,
+     "dur": 6.88,
+     "katex": "8\\ge 19\\ \\text{false}",
+     "line": "هل 8 ≥ 19؟ لأ. يبقى z = 4 مش solution، (b)."
+    }
+   ]
+  },
+  {
+   "index": 40,
+   "topic": "Intervals, linear and compound inequalities",
+   "question": "Is $t=7$ a solution of $t^{2}+3t-10=4+8t$ ?",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "b",
+     "katex": "\\text{No}"
+    },
+    {
+     "key": "c",
+     "katex": "\\text{Only if } t\\neq 0"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{Yes}"
+    }
+   ],
+   "correct": "d",
+   "trap": "Both sides giving 60 is the point: a solution needs equality, and you have it.",
+   "audio": "audio/problem-40.mp3",
+   "duration_sec": 27.4,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 6.48,
+     "katex": "t^{2}+3t-10=4+8t,\\quad t=7",
+     "line": "نفس نوع اللي قبله: substitution، مش solving. الفرق إن دي معادلة مش متباينة."
+    },
+    {
+     "start": 6.48,
+     "dur": 6.6,
+     "katex": "7^{2}+3(7)-10=49+21-10=60",
+     "line": "الشمال: 49 + 21 − 10 = 60."
+    },
+    {
+     "start": 13.08,
+     "dur": 3.32,
+     "katex": "4+8(7)=60",
+     "line": "اليمين: 4 + 56 = 60."
+    },
+    {
+     "start": 16.4,
+     "dur": 11.0,
+     "katex": "60=60\\ \\text{true}",
+     "line": "الاتنين 60، يبقى أيوه solution، (d). لاحظ إن الرقم 7 طلع في الطرفين، وده اللي بيخلي السؤال يبان مش واضح."
+    }
+   ]
+  },
+  {
+   "index": 41,
+   "topic": "Quadratics and quadratic inequalities",
+   "question": "Solve: $-x^{2}-5x+6>0$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "(-\\infty,-6)\\cup(1,\\infty)"
+    },
+    {
+     "key": "b",
+     "katex": "(-1,6)"
+    },
+    {
+     "key": "c",
+     "katex": "(-6,1)"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "Solving it without flipping gives the outside region $(-\\\\infty,-6)\\\\cup(1,\\\\infty)$, the exact opposite.",
+   "audio": "audio/problem-41.mp3",
+   "duration_sec": 41.04,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 10.92,
+     "katex": "-x^{2}-5x+6>0",
+     "line": "أول حاجة: الـ x² معامله minus 1. قبل أي factoring، نضرب في minus 1 عشان نبقى في الشكل المريح — وده بيقلب العلامة."
+    },
+    {
+     "start": 10.92,
+     "dur": 7.44,
+     "katex": "x^{2}+5x-6<0",
+     "line": "نضرب في minus 1: x² + 5x − 6 < 0. خد بالك: العلامة اتقلبت."
+    },
+    {
+     "start": 18.36,
+     "dur": 11.48,
+     "katex": "(x+6)(x-1)<0",
+     "line": "نفك: رقمين ضربهم minus 6 ومجموعهم 5، يعني 6 وminus 1. يبقى (x+6)(x−1) < 0."
+    },
+    {
+     "start": 29.84,
+     "dur": 11.2,
+     "katex": "x\\in(-6,1)",
+     "line": "الـ roots: minus 6 و1. الحاصل سالب بينهم، لأن الشكل U والـ x² موجب. يبقى −6 < x < 1، (c)."
+    }
+   ]
+  },
+  {
+   "index": 42,
+   "topic": "Quadratics and quadratic inequalities",
+   "question": "Solve: $x^{2}-8x+16>0$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\mathbb{R}"
+    },
+    {
+     "key": "b",
+     "katex": "x\\neq 4"
+    },
+    {
+     "key": "c",
+     "katex": "x>4"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "Answering $\\\\mathbb{R}$: the square is zero at $x=4$, and the inequality is strict.",
+   "audio": "audio/problem-42.mp3",
+   "duration_sec": 24.48,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 8.48,
+     "katex": "x^{2}-8x+16>0",
+     "line": "نفك الأول: ده perfect square، لأن 16 = 4² و8 = 2×4."
+    },
+    {
+     "start": 8.48,
+     "dur": 9.76,
+     "katex": "(x-4)^{2}>0",
+     "line": "يبقى (x−4)² > 0. أي square دايمًا ≥ 0، فالحالة الوحيدة اللي مش أكبر من صفر هي لما تساوي صفر."
+    },
+    {
+     "start": 18.24,
+     "dur": 6.24,
+     "katex": "x\\neq 4",
+     "line": "الـ square = 0 بس عند x = 4. فكل الأعداد ماعدا 4 بتحقق."
+    }
+   ]
+  },
+  {
+   "index": 43,
+   "topic": "Quadratics and quadratic inequalities",
+   "question": "Solve: $-9x^{2}+29x-6\\ge 0$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\left[\\dfrac{2}{9},3\\right]"
+    },
+    {
+     "key": "b",
+     "katex": "\\left[-3,-\\dfrac{2}{9}\\right]"
+    },
+    {
+     "key": "c",
+     "katex": "\\left(\\dfrac{2}{9},3\\right)"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "$[-3,-\\\\frac29]$ comes from using $+3$ and $-\\\\frac29$: check the signs by multiplying the factors back out.",
+   "audio": "audio/problem-43.mp3",
+   "duration_sec": 31.08,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 5.32,
+     "katex": "-9x^{2}+29x-6\\ge 0",
+     "line": "معامل x² سالب تاني، فنضرب في minus 1 ونقلب العلامة."
+    },
+    {
+     "start": 5.32,
+     "dur": 15.24,
+     "katex": "9x^{2}-29x+6\\le 0\\;\\Rightarrow\\;(9x-2)(x-3)\\le 0",
+     "line": "يبقى 9x² − 29x + 6 ≤ 0. نفك: 9x² − 29x + 6 = (9x − 2)(x − 3)."
+    },
+    {
+     "start": 20.56,
+     "dur": 10.52,
+     "katex": "\\dfrac{2}{9}\\le x\\le 3",
+     "line": "الـ roots: x = 2/9 وx = 3. الحاصل ≤ 0 بينهم، والطرفين داخلين لأن العلامة ≤."
+    }
+   ]
+  },
+  {
+   "index": 44,
+   "topic": "Quadratics and quadratic inequalities",
+   "question": "The solutions of the quadratic equation $2x^{2}-9x+10=0$ are:",
+   "options": [
+    {
+     "key": "a",
+     "katex": "2 \\text{ and } 4"
+    },
+    {
+     "key": "b",
+     "katex": "2,\\ \\dfrac{5}{2}\\text{ and }-\\dfrac{5}{2}"
+    },
+    {
+     "key": "c",
+     "katex": "1 \\text{ and } 5"
+    },
+    {
+     "key": "d",
+     "katex": "2 \\text{ and } \\dfrac{5}{2}"
+    }
+   ],
+   "correct": "d",
+   "trap": "(d) has three roots: a quadratic cannot have three.",
+   "audio": "audio/problem-44.mp3",
+   "duration_sec": 34.88,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.56,
+     "katex": "2x^{2}-9x+10=0",
+     "line": "معادلة تربيعية، يبقى solution set فيها على الأكثر حلين. الاختيار (d) فيه تلاتة، فده مستبعد من الأول."
+    },
+    {
+     "start": 7.56,
+     "dur": 10.04,
+     "katex": "2x^{2}-5x-4x+10=0",
+     "line": "نجرب factoring: عايزين رقمين ضربهم 2×10 = 20 ومجموعهم minus 9. الرقمين minus 5 وminus 4."
+    },
+    {
+     "start": 17.6,
+     "dur": 12.68,
+     "katex": "(2x-5)(x-2)=0",
+     "line": "نجمّع: x(2x − 5) − 2(2x − 5) = 0، يعني (2x − 5)(x − 2) = 0."
+    },
+    {
+     "start": 30.28,
+     "dur": 4.6,
+     "katex": "x=\\dfrac{5}{2}\\ \\text{or}\\ x=2",
+     "line": "يبقى x = 5/2 أو x = 2، (d)."
+    }
+   ]
+  },
+  {
+   "index": 45,
+   "topic": "Absolute value",
+   "question": "Solve: $|x-2|=6$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\{4,-8\\}"
+    },
+    {
+     "key": "b",
+     "katex": "\\{-4,8\\}"
+    },
+    {
+     "key": "c",
+     "katex": "\\{8\\}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "Taking only the positive case: the absolute value kills the sign, so both cases exist.",
+   "audio": "audio/problem-45.mp3",
+   "duration_sec": 29.6,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 9.8,
+     "katex": "|x-2|=6",
+     "line": "معادلة absolute value. القاعدة: |A| = عدد موجب معناها A = العدد أو A = سالبه. حالتين، مش حالة."
+    },
+    {
+     "start": 9.8,
+     "dur": 6.04,
+     "katex": "x-2=6\\;\\Rightarrow\\;x=8",
+     "line": "الحالة الأولى: x − 2 = 6، يعني x = 8."
+    },
+    {
+     "start": 15.84,
+     "dur": 6.96,
+     "katex": "x-2=-6\\;\\Rightarrow\\;x=-4",
+     "line": "الحالة التانية: x − 2 = −6، يعني x = −4."
+    },
+    {
+     "start": 22.8,
+     "dur": 6.8,
+     "katex": "x\\in\\{-4,8\\}",
+     "line": "الحلين: {−4, 8}، (b). اللي يختار {8} بس يبقى نسي الحالة التانية."
+    }
+   ]
+  },
+  {
+   "index": 46,
+   "topic": "Absolute value",
+   "question": "Solve: $3\\left|\\dfrac{1}{2}x+2\\right|+6<15$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "(-10,2)"
+    },
+    {
+     "key": "b",
+     "katex": "(-2,10)"
+    },
+    {
+     "key": "c",
+     "katex": "(-5,1)"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "$(-5,1)$ is the answer you get if you forget to multiply by 2 at the end.",
+   "audio": "audio/problem-46.mp3",
+   "duration_sec": 36.96,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 9.64,
+     "katex": "3\\left|\\dfrac{1}{2}x+2\\right|+6<15",
+     "line": "متباينة فيها absolute value ومضروبة في 3 وزايد 6. الـ route: نعزل الـ absolute value لوحده الأول، وبعدين نفك."
+    },
+    {
+     "start": 9.64,
+     "dur": 8.64,
+     "katex": "\\left|\\dfrac{1}{2}x+2\\right|<3",
+     "line": "نطرح 6: 3|...| < 9، ونقسم على 3: |½x + 2| < 3."
+    },
+    {
+     "start": 18.28,
+     "dur": 8.56,
+     "katex": "-3<\\dfrac{1}{2}x+2<3",
+     "line": "أصغر من عدد موجب معناها محصور بينه وبين سالبه: −3 < ½x + 2 < 3."
+    },
+    {
+     "start": 26.84,
+     "dur": 10.12,
+     "katex": "-10<x<2",
+     "line": "نطرح 2: −5 < ½x < 1، ونضرب في 2: −10 < x < 2، (a)."
+    }
+   ]
+  },
+  {
+   "index": 47,
+   "topic": "Absolute value",
+   "question": "Solve: $2|x-9|+6>6$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\mathbb{R}"
+    },
+    {
+     "key": "b",
+     "katex": "(-\\infty,9)\\cup(9,\\infty)"
+    },
+    {
+     "key": "c",
+     "katex": "(9,\\infty)"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "Answering $\\\\mathbb{R}$: at $x=9$ the value is 0, and the inequality is strict.",
+   "audio": "audio/problem-47.mp3",
+   "duration_sec": 31.36,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 4.28,
+     "katex": "2|x-9|+6>6",
+     "line": "نعزل الـ absolute value الأول: نطرح 6 من الطرفين."
+    },
+    {
+     "start": 4.28,
+     "dur": 8.4,
+     "katex": "|x-9|>0",
+     "line": "يبقى 2|x−9| > 0، ونقسم على 2: |x−9| > 0."
+    },
+    {
+     "start": 12.68,
+     "dur": 10.24,
+     "katex": "x\\neq 9",
+     "line": "الـ absolute value دايمًا ≥ 0، فمتى تكون أكبر من صفر تمامًا؟ لما اللي جوه مش صفر. يعني x ≠ 9."
+    },
+    {
+     "start": 22.92,
+     "dur": 8.44,
+     "katex": "x\\in(-\\infty,9)\\cup(9,\\infty)",
+     "line": "بالـ interval: كل الأعداد ماعدا 9، يعني (−∞,9) ∪ (9,∞)، (b)."
+    }
+   ]
+  },
+  {
+   "index": 48,
+   "topic": "Absolute value",
+   "question": "Solve: $|x^{2}+1|=2x$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "b",
+     "katex": "x=\\pm 1"
+    },
+    {
+     "key": "c",
+     "katex": "\\text{no solution}"
+    },
+    {
+     "key": "d",
+     "katex": "x=1"
+    }
+   ],
+   "correct": "d",
+   "trap": "$x=-1$ looks tempting by symmetry, but the right-hand side $2x$ would be negative.",
+   "audio": "audio/problem-48.mp3",
+   "duration_sec": 48.76,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 9.24,
+     "katex": "|x^{2}+1|=2x",
+     "line": "معادلة absolute value، بس اللي جوه تربيعي. قبل ما نفك حالتين، نسأل سؤال بيوفر وقت: إشارة x² + 1 إيه؟"
+    },
+    {
+     "start": 9.24,
+     "dur": 9.36,
+     "katex": "x^{2}+1=2x,\\quad x\\ge 0",
+     "line": "x² + 1 دايمًا موجب، فالـ absolute value مالهاش لازمة هنا. ونفس الوقت لازم 2x ≥ 0 عشان يساوي قيمة موجبة."
+    },
+    {
+     "start": 18.6,
+     "dur": 11.64,
+     "katex": "(x-1)^{2}=0\\;\\Rightarrow\\;x=1",
+     "line": "نرتب: x² − 2x + 1 = 0، يعني (x−1)² = 0، يعني x = 1."
+    },
+    {
+     "start": 30.24,
+     "dur": 18.52,
+     "katex": "x=1",
+     "line": "نتأكد: 1² + 1 = 2 و2×1 = 2. مظبوط، (d). الحالة التانية x²+1 = −2x مالهاش حل حقيقي."
+    }
+   ]
+  },
+  {
+   "index": 49,
+   "topic": "Absolute value",
+   "question": "Solve: $1\\le|x-1|\\le 3$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "[-2,0]"
+    },
+    {
+     "key": "b",
+     "katex": "[-4,-2]\\cup[0,2]"
+    },
+    {
+     "key": "c",
+     "katex": "[-2,0]\\cup[2,4]"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "$[-2,4]$ ignores the lower bound and fills the gap around $x=1$, where $|x-1|=0$.",
+   "audio": "audio/problem-49.mp3",
+   "duration_sec": 60.84,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 10.8,
+     "katex": "1\\le|x-1|\\le 3",
+     "line": "ده أهم سؤال في الامتحان بالنسبة لشابتر واحد: absolute value بين رقمين. معناها متباينتين مع بعض، والنتيجة intersection مش union."
+    },
+    {
+     "start": 10.8,
+     "dur": 15.0,
+     "katex": "|x-1|\\ge 1\\;\\Rightarrow\\;x\\le 0\\ \\text{or}\\ x\\ge 2",
+     "line": "المتباينة الأولى: |x−1| ≥ 1 معناها x − 1 ≥ 1 أو x − 1 ≤ −1، يعني x ≥ 2 أو x ≤ 0."
+    },
+    {
+     "start": 25.8,
+     "dur": 16.76,
+     "katex": "|x-1|\\le 3\\;\\Rightarrow\\;-2\\le x\\le 4",
+     "line": "التانية: |x−1| ≤ 3 معناها محصور: −3 ≤ x − 1 ≤ 3، يعني −2 ≤ x ≤ 4."
+    },
+    {
+     "start": 42.56,
+     "dur": 9.36,
+     "katex": "x\\in[-2,0]\\cup[2,4]",
+     "line": "دلوقتي نعمل intersection: الجزء اللي من الأولى واللي جوه المدى التاني. يطلع [−2,0] مع [2,4]."
+    },
+    {
+     "start": 51.92,
+     "dur": 8.92,
+     "katex": "x\\in[-2,0]\\cup[2,4]",
+     "line": "يعني (c). اللي يختار [−2,4] يبقى حل التانية بس ونسي إن الـ absolute value لازم تكون ≥ 1 كمان."
+    }
+   ]
+  },
+  {
+   "index": 50,
+   "topic": "Absolute value",
+   "question": "Solve: $1\\le|x+1|\\le 3$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "[-4,-2]\\cup[0,2]"
+    },
+    {
+     "key": "b",
+     "katex": "[-2,0]\\cup[2,4]"
+    },
+    {
+     "key": "c",
+     "katex": "[-4,2]"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "$[-4,2]$ is the inner inequality alone, the classic wrong answer.",
+   "audio": "audio/problem-50.mp3",
+   "duration_sec": 51.16,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 9.52,
+     "katex": "1\\le|x+1|\\le 3",
+     "line": "نفس سؤال الامتحان في الموديل B: نفس الشكل، بس الإشارة جوه الـ absolute value اتغيرت. نفس الخطوتين، والفرق في الـ shift."
+    },
+    {
+     "start": 9.52,
+     "dur": 21.16,
+     "katex": "|x+1|\\ge 1\\;\\Rightarrow\\;x\\le -2\\ \\text{or}\\ x\\ge 0",
+     "line": "الأولى: |x+1| ≥ 1 يعني x + 1 ≥ 1 أو x + 1 ≤ −1، يعني x ≥ 0 أو x ≤ −2."
+    },
+    {
+     "start": 30.68,
+     "dur": 14.92,
+     "katex": "|x+1|\\le 3\\;\\Rightarrow\\;-4\\le x\\le 2",
+     "line": "التانية: |x+1| ≤ 3 يعني −3 ≤ x + 1 ≤ 3، يعني −4 ≤ x ≤ 2."
+    },
+    {
+     "start": 45.6,
+     "dur": 5.56,
+     "katex": "x\\in[-4,-2]\\cup[0,2]",
+     "line": "الـ intersection: [−4,−2] مع [0,2]، (a)."
+    }
+   ]
+  }
+ ]
+}
